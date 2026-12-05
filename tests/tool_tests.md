@@ -20,4 +20,4 @@ Phase 1 passes only when every tool below passes or has a written fallback.
 | Zoho Calendar | Event in the Marketing calendar | | Pending | Step 7 |
 | Zoho Social | Schedule one founder and one company post | | Pending | Company brand channels all token_active on 2026-12-05 (Facebook, X, LinkedIn page, Instagram, Google Business, YouTube, TikTok, WhatsApp) |
 | WordPress | Save a blog draft | | Pending | Step 7 |
-| Zoho Mail | Gate email and reply | | Pending | Step 7 |
+| Zoho Mail | Gate email and reply | 2026-12-05 | Send: Pass; reply: pending | Gate 1 email sent from tariq.gooro@intelliconnect.ae |

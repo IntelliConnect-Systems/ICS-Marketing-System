@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- Gate 1 pack written (`months/2027_01/gate_1.md`), emailed to Tariq, and logged in the Recommendations tab: themes T1 to T4 and decisions G1 to G9.
+
 - Added Tariq's personal LinkedIn analytics (12 posts) to the Review tab; export saved to the 1 Review folder. Step 4 closed.
 
 - Step 3 closed except LinkedIn. Verified all company channels active in Zoho Social. Personal LinkedIn analytics tested through Composio: blocked (needs r_member_postAnalytics from the pending LinkedIn app). TikTok Composio connection deferred.
