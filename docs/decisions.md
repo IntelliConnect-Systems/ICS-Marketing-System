@@ -31,3 +31,5 @@ Each decision is numbered and dated. Change a decision only with Tariq's yes, an
 | D25 | 2026-12-05 | January paid test: the device list quote reel and the AC room reel run as Meta ads alongside the lead form campaign | Gate 1 (G8) |
 | D26 | 2026-12-05 | First January blog: what iConnect is and how it works | Gate 1 (G9): home iconnect 349 impressions at position 15 |
 | D27 | 2026-12-05 | Blogs go to WordPress through the AI Engine MCP connector as drafts under the Editor user claude.marketing. Tariq presses Publish. No publishing, plugin, theme or settings changes by Claude | WordPress tool test |
+| D28 | 2026-12-05 | January structure locked: 35 pieces; founder video Mon and Thu 7 to 9 PM (placeholders), LinkedIn 9 AM Dubai, recording in the week of 7 to 13 Dec | Gate 2 |
+| D29 | 2026-12-05 | Calendar writes use caluid 7c83937387b5426096afe57bbe937fc1; group_950061712 returns CALENDAR_NOTFOUND | Calendar setup |

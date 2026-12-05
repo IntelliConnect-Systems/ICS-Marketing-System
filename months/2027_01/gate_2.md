@@ -1,6 +1,6 @@
 # Gate 2: January 2027 Month Structure
 
-Built 2026-12-05 in the Plan tab of the Master, rows 2 to 36 (35 pieces, status Planned). Waiting on Tariq's lock by Mon 14 Dec.
+Built 2026-12-05 in the Plan tab of the Master, rows 2 to 36 (35 pieces, status Planned). Locked by Tariq on 2026-12-05: Mon and Thu founder days approved as placeholders, LinkedIn at 9 AM Dubai, recording in the week of 7 to 13 Dec.
 
 ## Volumes
 
@@ -22,8 +22,12 @@ Built 2026-12-05 in the Plan tab of the Master, rows 2 to 36 (35 pieces, status 
 - KNX cap: 1 piece (FV07, retrofit offer).
 - No posting to @intelliconnectsystems (G6). Hook as title on every reel (G7).
 
-## Open points for Tariq
+## Cycle dates (Marketing calendar)
 
-1. Posting days Mon and Thu for founder video.
-2. LinkedIn slot 9 AM Dubai.
-3. Recording day for 8 founder videos, before editor handoff on 21 Dec.
+- Gate 3 scripts approved: Wed 9 Dec
+- Recording week: 7 to 13 Dec, day to confirm
+- Editor handoff: Mon 21 Dec
+- Week 1 delivery (FV01, FV02): Fri 25 Dec
+- Gate 4 batch scheduled in Zoho Social: Thu 31 Dec
+
+All 35 pieces are on the Marketing calendar (PD01 and PD02 share one entry).

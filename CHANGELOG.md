@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (Gate 2)
+
+- Gate 2 locked (D28). Plan slots confirmed. Control B24 recording week set.
+- Marketing calendar filled: 5 cycle dates plus every January piece. Steps 8 and 10 done.
+
 ## 2026-12-05 (Month Structure)
 
 - January Month Structure built in the Plan tab: 35 pieces across FV, CS, FL, CL, WB, GB, SE, PD. Control B21 set to themes T1 to T4. Gate 2 pack in months/2027_01/gate_2.md.
