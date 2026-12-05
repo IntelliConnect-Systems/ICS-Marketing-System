@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (Scripts)
+
+- FV01 to FV08 scripts drafted for Gate 3; Google Doc in 2027_01 4 Production; Plan rows set to Draft ready with script links.
+- WordPress test post 276 moved to the trash after Tariq approved in AI Engine.
+
 ## 2026-12-05 (Gate 2)
 
 - Gate 2 locked (D28). Plan slots confirmed. Control B24 recording week set.
