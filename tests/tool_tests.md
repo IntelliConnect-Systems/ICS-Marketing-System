@@ -12,7 +12,7 @@ Phase 1 passes only when every tool below passes or has a written fallback.
 | Composio YouTube | Per video analytics, both channels | 2026-12-05 | Pass | Video titles work for the founder channel; the company channel's Data API quota ran out |
 | Composio LinkedIn | Company page and share stats | 2026-12-04 | Fail | 403, missing admin scope. Reconnect needed |
 | LinkedIn personal post stats | Manual export | | Pending | No API route |
-| TikTok | Manual export | | Pending | No connector |
+| TikTok | Composio TikTok: list videos with stats | | Pending | Connection started 2026-12-05; manual export is the fallback |
 | Search Console via Composio | Queries for sc-domain:intelliconnect.ae | 2026-12-04 | Pass | |
 | Meta Ads connector | Account spend for November | 2026-12-04 | Pass | |
 | Firecrawl | Trend and competitor search | 2026-12-05 | Pass | Instagram reel scrape costs 10 credits each |

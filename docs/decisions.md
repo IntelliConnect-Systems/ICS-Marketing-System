@@ -19,3 +19,5 @@ Each decision is numbered and dated. Change a decision only with Tariq's yes, an
 | D13 | 2026-12-04 | The system lives in its own Drive folder, separate from Founder Content | The system covers every stream, not only founder content |
 | D14 | 2026-12-05 | Review window for the January cycle is 1 Sep to 30 Nov 2026, one off | Little posting in October and November |
 | D15 | 2026-12-05 | This GitHub repo is the source of truth for the system; the Claude plan doc is a frozen v2 copy | Keeps context, status and lessons across sessions and feeds the Phase 2 agent |
+| D16 | 2026-12-05 | Editor turnaround is 2 to 4 days per batch; handoff by day 21 keeps week 1 of the next month ready by the end of week 4 | Tariq confirmed the editor's pace |
+| D17 | 2026-12-05 | Add "Organic Social" to the Bigin Lead Source dropdown so content can be credited with leads | 43 of 48 Sep to Nov deals came from Meta ads and none could be credited to content |

@@ -17,7 +17,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 |---|---|---|---|---|
 | 1 | Marketing System folder and Marketing Master skeleton: seven tabs, Control filled | Claude | Sat 5 Dec | Done |
 | 2 | Data access check: Instagram x3, Facebook, YouTube, Meta Ads, Search Console, LinkedIn | Claude | Sat 5 Dec | Done, except LinkedIn (needs reconnect) |
-| 3 | Access fixes: reconnect company Instagram in Zoho Social; connect founder YouTube in Composio (done); reconnect LinkedIn in Composio with company page admin rights; export Sep to Nov TikTok for both accounts; export Sep to Nov LinkedIn post analytics for Tariq's profile | Tariq | Sat 5 Dec | In progress |
+| 3 | Access fixes: reconnect company Instagram in Zoho Social; connect founder YouTube in Composio (done); reconnect LinkedIn in Composio with company page admin rights; export Sep to Nov TikTok for both accounts; export Sep to Nov LinkedIn post analytics for Tariq's profile | Tariq | Sat 5 Dec | In progress: LinkedIn waiting on LinkedIn app approval; LinkedIn exports coming; TikTok connect link sent (Composio has TikTok); founder YouTube done |
 | 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | In progress: Instagram, Facebook, YouTube and Bigin leads in; LinkedIn and TikTok waiting on step 3 |
 | 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Done, first pass (13 findings) |
 | 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Not started |
@@ -32,7 +32,8 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Blockers
 
-- LinkedIn: Composio connection lacks company page admin rights (403). Tariq to reconnect.
+- LinkedIn: company page access waits on LinkedIn approving the IntelliConnect LinkedIn app. Tariq exports profile stats in the meantime.
+- Bigin: "Organic Social" must be added to the Lead Source dropdown in Bigin settings by Tariq (the Bigin connector cannot edit fields).
 - Company YouTube titles: the company channel's Data API quota is still exhausted. Retry on 6 Dec.
 
 ## Next actions
@@ -43,5 +44,4 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Open questions for Tariq
 
-- Editor turnaround and availability over 22 to 31 Dec.
-- Add an Organic Social option to the Bigin Lead Source field so content can be credited with leads?
+- Editor availability over 22 to 31 Dec.

@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- D16 editor turnaround 2 to 4 days; D17 Organic Social lead source. LinkedIn company access waits on LinkedIn app approval. TikTok connection started in Composio, replacing the manual export if it completes.
+
 - Repo moved from tariqgooro to the IntelliConnect-Systems organisation: https://github.com/IntelliConnect-Systems/ics-marketing-system
 
 - Step 4: founder YouTube titles added to the Review tab; Bigin leads by source for Sep to Nov added to the review summary (43 of 48 from Meta ads, none credited to organic social).
