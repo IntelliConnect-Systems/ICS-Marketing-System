@@ -4,7 +4,7 @@ Phase 1 passes only when every tool below passes or has a written fallback.
 
 | Tool | Test | Date | Result | Notes |
 |---|---|---|---|---|
-| Google Drive and Sheets | Create folders and the Master; write and format tabs | 2026-12-04 | Pass | Drive account tariq.gooro@gmail.com |
+| Google Drive and Sheets | Create folders and the Master; write and format tabs; upload export files | 2026-12-05 | Pass | Drive account tariq.gooro@gmail.com |
 | Composio Instagram @tariqgooro | Posts with views, reach, saves, shares | 2026-12-04 | Pass | Posts from before the business account switch have no insights; use a since date |
 | Composio Instagram @intelliconnect_systems | Same | 2026-12-04 | Pass | |
 | Composio Instagram @intelliconnectsystems | Same | 2026-12-04 | Pass | Retired handle |
@@ -17,7 +17,7 @@ Phase 1 passes only when every tool below passes or has a written fallback.
 | Meta Ads connector | Account spend for November | 2026-12-04 | Pass | |
 | Firecrawl | Trend and competitor search | 2026-12-05 | Pass | Instagram reel scrape costs 10 credits each |
 | Zoho Bigin | Deals by lead source for Sep to Nov | 2026-12-05 | Pass | |
-| Zoho Calendar | Event in the Marketing calendar | | Pending | Step 7 |
-| Zoho Social | Schedule one founder and one company post | | Pending | Company brand channels all token_active on 2026-12-05 (Facebook, X, LinkedIn page, Instagram, Google Business, YouTube, TikTok, WhatsApp) |
-| WordPress | Save a blog draft | | Pending | Step 7 |
+| Zoho Calendar | Event in the Marketing calendar | 2026-12-05 | Blocked | The Zoho Calendar connector can add, find and delete events but cannot create or list calendars. Tariq creates the Marketing calendar plus one test event; Claude then reads its calendar ID from the event |
+| Zoho Social | Schedule one founder and one company post | | Deferred to step 12 | Test with the first real January posts after Gate 4, instead of dummy posts; Company brand channels all token_active on 2026-12-05 (Facebook, X, LinkedIn page, Instagram, Google Business, YouTube, TikTok, WhatsApp) |
+| WordPress | Save a blog draft | 2026-12-05 | No route yet | Hostinger connector has no post endpoints; Composio has no WordPress toolkit. Options: Google Doc handoff, browser drafting in WP admin, or a WordPress connector Tariq sets up |
 | Zoho Mail | Gate email and reply | 2026-12-05 | Send: Pass; reply: pending | Gate 1 email sent from tariq.gooro@intelliconnect.ae |

@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- Step 7 started: Zoho Calendar connector cannot create calendars; no WordPress post route in the current connectors; Zoho Social test moved to step 12.
+
 - Gate 1 passed: Tariq replied "ok". Decisions D18 to D26 recorded; Gate 1 publishing rules added to rules.md; Recommendations tab marked Approved.
 
 - Gate 1 pack written (`months/2027_01/gate_1.md`), emailed to Tariq, and logged in the Recommendations tab: themes T1 to T4 and decisions G1 to G9.
