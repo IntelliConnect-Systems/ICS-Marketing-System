@@ -30,6 +30,13 @@ Every piece of text the system produces passes these checks. A piece that fails 
 - Hashtags: 5 to 6 per post.
 - Standard CTA: "Request a Free Consultation", pointing to the qualification landing page. WhatsApp only for warm or referral traffic.
 
+## Publishing rules from Gate 1 (5 Dec 2026)
+
+- Every Short and reel title is the hook, never a file name (D24).
+- Nothing posts to @intelliconnectsystems on Instagram (D23).
+- At least 2 save worthy pieces a month (D22).
+- Founder LinkedIn leads with text posts that call out an industry habit (D19).
+
 ## Claims
 
 - No invented clients, results, reviews, prices or trends.

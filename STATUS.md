@@ -6,7 +6,7 @@ Last updated: 2026-12-05 (06:20)
 
 - Phase: 1 (system built and run by hand)
 - Month being planned: January 2027
-- Cycle week: Week 1 (review and research), view locks Mon 7 Dec
+- Cycle week: Week 1 done early (Gate 1 passed 5 Dec); week 2 structure locks Mon 14 Dec
 - Review window for this cycle: 1 Sep to 30 Nov 2026 (one off; posting stopped between 10 Oct and 28 Nov)
 
 ## Build tracker
@@ -20,7 +20,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 3 | Access fixes | Tariq | Sat 5 Dec | Done, except LinkedIn: company Instagram, LinkedIn page and both TikToks are active in Zoho Social; founder YouTube connected in Composio; TikTok and LinkedIn data come from monthly exports until the LinkedIn app is approved and the Composio TikTok setup is rebuilt |
 | 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | Done (company YouTube titles still pending on API quota) |
 | 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Done, first pass (13 findings) |
-| 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Waiting on Tariq: pack emailed 5 Dec (`months/2027_01/gate_1.md`) |
+| 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Done: "ok" on 5 Dec, all as recommended (D18 to D26) |
 | 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | Not started |
 | 8 | Marketing calendar in Zoho Calendar with the January cycle deadlines | Claude | Thu 10 Dec | Not started |
 | 9 | Knowledge files, first versions: context, rules, Hook Bank, 5 format templates | Claude | Sun 13 Dec | In progress: rules and Hook Bank seeded |
@@ -39,7 +39,6 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Next actions
 
-2. Apply Tariq's Gate 1 reply to the Recommendations tab and decisions.md.
 3. Start step 7 tool tests (Zoho Calendar, WordPress draft, Drive folder generation).
 
 ## Open questions for Tariq

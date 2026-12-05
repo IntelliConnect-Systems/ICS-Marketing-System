@@ -1,6 +1,6 @@
 # Gate 1: January 2027
 
-Sent to Tariq by email on 2026-12-05. Reply by Mon 7 Dec. Evidence: `review_summary.md`, the Review and Research tabs of the Master, `knowledge/hook_bank.md`.
+Sent to Tariq by email on 2026-12-05. Result: "ok" on 2026-12-05, everything approved as recommended (G3 option A). Recorded as D18 to D26. Evidence: `review_summary.md`, the Review and Research tabs of the Master, `knowledge/hook_bank.md`.
 
 ## Part 1: what Sep to Nov told us
 

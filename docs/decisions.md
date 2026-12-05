@@ -21,3 +21,12 @@ Each decision is numbered and dated. Change a decision only with Tariq's yes, an
 | D15 | 2026-12-05 | This GitHub repo is the source of truth for the system; the Claude plan doc is a frozen v2 copy | Keeps context, status and lessons across sessions and feeds the Phase 2 agent |
 | D16 | 2026-12-05 | Editor turnaround is 2 to 4 days per batch; handoff by day 21 keeps week 1 of the next month ready by the end of week 4 | Tariq confirmed the editor's pace |
 | D17 | 2026-12-05 | Add "Organic Social" to the Bigin Lead Source dropdown so content can be credited with leads | 43 of 48 Sep to Nov deals came from Meta ads and none could be credited to content |
+| D18 | 2026-12-05 | January themes: T1 Built around how you live, T2 Rooms and systems that waste, T3 Works on its worst day, T4 Plan before the walls close | Gate 1 (G1) |
+| D19 | 2026-12-05 | Founder LinkedIn leads with text posts, 1 to 2 a week; reels go to LinkedIn only as an extra | Gate 1 (G2): text 429 vs reels 58 to 133 impressions |
+| D20 | 2026-12-05 | LinkedIn builds UAE reach on purpose: about 15 Dubai designers, architects, fit out firms and developers connected a week | Gate 1 (G3 option A): profile audience 26% Sydney, 2% Dubai |
+| D21 | 2026-12-05 | Company LinkedIn page carries light reposts of founder pieces only in January | Gate 1 (G4) |
+| D22 | 2026-12-05 | Every month includes at least 2 save worthy pieces (checklist, quote review, before you sign) | Gate 1 (G5): saves near zero |
+| D23 | 2026-12-05 | No posting to the retired @intelliconnectsystems Instagram handle | Gate 1 (G6) |
+| D24 | 2026-12-05 | Every Short and reel goes out with the hook as its title, never a file name | Gate 1 (G7) |
+| D25 | 2026-12-05 | January paid test: the device list quote reel and the AC room reel run as Meta ads alongside the lead form campaign | Gate 1 (G8) |
+| D26 | 2026-12-05 | First January blog: what iConnect is and how it works | Gate 1 (G9): home iconnect 349 impressions at position 15 |
