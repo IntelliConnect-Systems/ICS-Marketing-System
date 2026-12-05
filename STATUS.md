@@ -6,7 +6,8 @@ Last updated: 2026-12-05 (06:20)
 
 - Phase: 1 (system built and run by hand)
 - Month being planned: January 2027
-- Cycle week: Week 1 done early (Gate 1 passed 5 Dec); week 2 structure locks Mon 14 Dec
+- Cycle: January 2027 is in Phase 3 (Production). Phases 1 and 2 done 5 Dec. Gate 3 (scripts) due Wed 16 Dec, recording 17 to 19 Dec, editor handoff Mon 21 Dec, Phase 4 ends Thu 31 Dec.
+- Process tracker: Zoho Projects "ICS Marketing System" (portal 880716882, project 2449564000001165003). Rollout steps R01 to R16 and the monthly phases live there; this file mirrors it.
 - Review window for this cycle: 1 Sep to 30 Nov 2026 (one off; posting stopped between 10 Oct and 28 Nov)
 
 ## Build tracker
@@ -26,9 +27,9 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 9 | Knowledge files, first versions: context, rules, Hook Bank, 5 format templates | Claude | Sun 13 Dec | In progress: rules and Hook Bank seeded |
 | 10 | Recommendations and the January Month Structure; Gate 2 | Claude, then Tariq | Mon 14 Dec | Done: Gate 2 locked 5 Dec, 35 pieces (months/2027_01/gate_2.md) |
 | 11 | Production pack, Gate 3 on scripts, recording, editor handoff | Claude, Tariq, editor | Mon 21 Dec | In progress: FV01 to FV08 scripts Draft ready for Gate 3 (Drive 4 Production, months/2027_01/fv_scripts_gate3.md) |
-| 12 | January week 1 delivered and scheduled; Gate 4 per piece | Editor, Tariq | Thu 31 Dec | Not started |
+| 12 | January posting week 1 delivered and scheduled; Gate 4 per piece | Editor, Tariq | Thu 31 Dec | Not started |
 | 13 | Runbook pages for weeks 1 to 4; skill tidy up | Claude | Thu 31 Dec | Not started |
-| 14 | Phase 1 exit test | Tariq | End of January | Not started |
+| 14 | Rollout 1 exit test | Tariq | End of January | Not started |
 
 ## Blockers
 

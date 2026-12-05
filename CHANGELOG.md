@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 (Phases and tracker)
+
+- Terminology: monthly cycle is Phase 1 to 4; build stages are Rollout 1 and 2 (D30). Docs updated; decision log keeps original wording.
+- Zoho Projects "ICS Marketing System" created with Rollout steps R01 to R16 and January Phases 1 to 4 (D31).
+- January back on schedule: Gate 3 16 Dec, recording 17 to 19 Dec (D32). Calendar entries added; two old entries (Gate 3 on 9 Dec, recording week 7 to 13 Dec) could not be deleted by API.
+
 ## 2026-12-05 (Scripts)
 
 - FV01 to FV08 scripts drafted for Gate 3; Google Doc in 2027_01 4 Production; Plan rows set to Draft ready with script links.

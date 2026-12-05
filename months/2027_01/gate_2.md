@@ -24,10 +24,10 @@ Built 2026-12-05 in the Plan tab of the Master, rows 2 to 36 (35 pieces, status 
 
 ## Cycle dates (Marketing calendar)
 
-- Gate 3 scripts approved: Wed 9 Dec
-- Recording week: 7 to 13 Dec, day to confirm
+- Gate 3 scripts approved: Wed 16 Dec
+- Recording: 17 to 19 Dec, half day
 - Editor handoff: Mon 21 Dec
-- Week 1 delivery (FV01, FV02): Fri 25 Dec
+- Posting week 1 delivery (FV01, FV02): Fri 25 Dec
 - Gate 4 batch scheduled in Zoho Social: Thu 31 Dec
 
 All 35 pieces are on the Marketing calendar (PD01 and PD02 share one entry).

@@ -33,3 +33,6 @@ Each decision is numbered and dated. Change a decision only with Tariq's yes, an
 | D27 | 2026-12-05 | Blogs go to WordPress through the AI Engine MCP connector as drafts under the Editor user claude.marketing. Tariq presses Publish. No publishing, plugin, theme or settings changes by Claude | WordPress tool test |
 | D28 | 2026-12-05 | January structure locked: 35 pieces; founder video Mon and Thu 7 to 9 PM (placeholders), LinkedIn 9 AM Dubai, recording in the week of 7 to 13 Dec | Gate 2 |
 | D29 | 2026-12-05 | Calendar writes use caluid 7c83937387b5426096afe57bbe937fc1; group_950061712 returns CALENDAR_NOTFOUND | Calendar setup |
+| D30 | 2026-12-05 | Terminology: the monthly cycle runs in Phase 1 to Phase 4, defined by work, not weeks; Phase 1 starts on the 7th, gates start the next phase, Phase 4 ends by month end. The system build stages become Rollout 1 (by hand) and Rollout 2 (agent). Earlier entries keep their original wording | Tariq, 5 Dec |
+| D31 | 2026-12-05 | Process tracking lives in Zoho Projects "ICS Marketing System": one phase (milestone) per monthly Phase, gate tasks assigned to Tariq, Rollout task list for the build. Pieces and results stay in the Master | Tariq, 5 Dec |
+| D32 | 2026-12-05 | January back on schedule: Gate 3 by Wed 16 Dec, recording 17 to 19 Dec, editor handoff Mon 21 Dec | Tariq, 5 Dec |

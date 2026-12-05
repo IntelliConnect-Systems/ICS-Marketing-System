@@ -1,6 +1,6 @@
 # Tool tests
 
-Phase 1 passes only when every tool below passes or has a written fallback.
+Rollout 1 passes only when every tool below passes or has a written fallback.
 
 | Tool | Test | Date | Result | Notes |
 |---|---|---|---|---|

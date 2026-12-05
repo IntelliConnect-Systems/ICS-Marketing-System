@@ -6,16 +6,16 @@ Dec 4, 2026 · @Tariq
 
 ## Summary
 
-Phase 1 builds the Marketing System and runs it by hand: one Marketing Master in Google Sheets, a Control tab that sets each stream's owner and depth, a four week cycle that always works one month ahead, a Marketing calendar in Zoho Calendar, and a manual test of every tool and plugin. Phase 2 adds the agent on top later, in five stages. January 2027 is planned in December as the first live run of Phase 1.
+Rollout 1 builds the Marketing System and runs it by hand: one Marketing Master in Google Sheets, a Control tab that sets each stream's owner and depth, a four week cycle that always works one month ahead, a Marketing calendar in Zoho Calendar, and a manual test of every tool and plugin. Rollout 2 adds the agent on top later, in five stages. January 2027 is planned in December as the first live run of Rollout 1.
 
 What changed in v2, from your replies of 4 Dec:
 
-- **Two phases, not three.** The old Phase 0 folds into Phase 1, the system. Everything agent related moves to Phase 2.
+- **Two phases, not three.** The old Phase 0 folds into Rollout 1, the system. Everything agent related moves to Rollout 2.
 - **Composio replaces Metricool.** Composio already returns Instagram views, reach, saves and shares for all three accounts, LinkedIn post and page stats, and company YouTube analytics. No new paid tool.
 - **Volumes.** Founder LinkedIn 1 to 2 a week. Blogs 1 to 2 a week. Paid ads planned now, with organic creatives running as ads from January to February 2027.
-- **Cadence.** Week 1 review and research, week 2 structure, week 3 production and editor handoff, week 4 receive and schedule, always one month ahead.
+- **Cadence.** Four phases a month, always one month ahead: Phase 1 review and research, Phase 2 structure, Phase 3 production and editor handoff, Phase 4 receive and schedule. Phases are defined by what they do, not by calendar weeks (D30). Phase 1 starts on the 7th; each gate approval starts the next phase; Phase 4 ends by the last day of the month; phases can overlap.
 - **Company accounts in lean mode.** No agency yet. The founder videos post separately from the company accounts with company captions. One editor for now; a separate company editor and poster later.
-- **Locked choices.** Google Sheets for the Master, a Zoho Marketing calendar, email approvals until Telegram arrives in Phase 2, and the January trial running now alongside the build.
+- **Locked choices.** Google Sheets for the Master, a Zoho Marketing calendar, email approvals until Telegram arrives in Rollout 2, and the January trial running now alongside the build.
 
 ## What I reviewed
 
@@ -109,14 +109,14 @@ The Control tab is the configuration you asked for: one row per stream plus a sh
 | Theme or campaign | New year renovation season |
 | Offers to push | Free consultation; retrofit for existing KNX villas |
 | Company mode | Lean (founder pieces posted separately on company accounts) or Agency |
-| Recording day | Your half day in week 3, set each month |
+| Recording day | Your half day in Phase 3, set each month |
 | Editor | One editor for founder and company for now |
 | Editor handoff | By day 21 of the month before posting |
-| Delivery | Week 1 material by the end of week 4, then weekly, one week ahead of posting |
+| Delivery | Posting week 1 material by the end of Phase 4, then weekly, one week ahead of posting |
 | Posting window | 7 to 9 PM Dubai time |
 | Hashtags per post | 5 to 6 |
 | KNX cap | 2 per 15 pieces |
-| Approval channel | Email now, Telegram in Phase 2 |
+| Approval channel | Email now, Telegram in Rollout 2 |
 | Phase | 1 system by hand; 2 agent, stages 1 to 5 |
 
 **Company streams today, lean mode.** Streams 3 and 4 reuse the founder pieces. Each founder video gets a second Plan row (CS) with company captions and its own post date, and each founder LinkedIn post gets an adapted company version (CL). **The agency case.** When an agency or a company poster joins, set streams 3 and 4 to owner "agency" and depth 1. The monthly run then exports a company Month Structure for them. Switch back by changing two cells.
@@ -127,15 +127,15 @@ Every month runs on a four week rhythm and always works one month ahead. In Dece
 
 | Week | Stages | Output (written to the Master) | Gate | Your time |
 | --- | --- | --- | --- | --- |
-| Week 1, days 1 to 7 | 1 Review the whole previous month: posts, hooks that worked and hooks that did not, formats, buyer profiles, Bigin leads by source. 2 Research: market trends, competitor outliers, search demand, real buyer questions | Review tab (keep, double down, kill list); Research tab with sources and dates | Gate 1: your view of last month and the themes, locked by day 7 | 15 to 20 min |
-| Week 2, days 8 to 14 | 3 Recommendations: hooks, angles, pillar balance. 4 Month Structure: reels, LinkedIn, blogs, case studies, company posts and paid creatives on dates and slots | Recommendations tab; Plan rows; Marketing calendar entries | Gate 2: structure locked by day 14 | 25 to 30 min |
-| Week 3, days 15 to 21 | 5 Production pack to each stream's depth. 6 Record; write blogs and LinkedIn drafts; hand raws to the editor | Drive month folder filled; status With editor | Gate 3: scripts approved before recording; handoff by day 21 | Recording half day plus 30 to 45 min |
-| Week 4, day 22 to month end | 7 Edit: week 1 material returns first. 8 Schedule each finished piece against its posting set | Zoho Social entries; post IDs logged | Gate 4: yes per piece | About 5 min a piece |
+| Phase 1, from the 7th | 1 Review the whole previous month: posts, hooks that worked and hooks that did not, formats, buyer profiles, Bigin leads by source. 2 Research: market trends, competitor outliers, search demand, real buyer questions | Review tab (keep, double down, kill list); Research tab with sources and dates | Gate 1: your view of last month and the themes, locked by day 7 | 15 to 20 min |
+| Phase 2, after Gate 1 | 3 Recommendations: hooks, angles, pillar balance. 4 Month Structure: reels, LinkedIn, blogs, case studies, company posts and paid creatives on dates and slots | Recommendations tab; Plan rows; Marketing calendar entries | Gate 2: structure locked by day 14 | 25 to 30 min |
+| Phase 3, after Gate 2 (handoff about 10 days before month end) | 5 Production pack to each stream's depth. 6 Record; write blogs and LinkedIn drafts; hand raws to the editor | Drive month folder filled; status With editor | Gate 3: scripts approved before recording; handoff by day 21 | Recording half day plus 30 to 45 min |
+| Phase 4, from the first edits to month end | 7 Edit: posting week 1 material returns first. 8 Schedule each finished piece against its posting set | Zoho Social entries; post IDs logged | Gate 4: yes per piece | About 5 min a piece |
 | Every Monday | 9 Measure: weekly log of the month now posting | Performance tab | None | 0 |
 
-**Delivery after week 4.** The editor delivers week 1 of the next month by its first day, then each following week at least one week before it posts. Confirm this turnaround with your editor; it sets the week 3 handoff date.
+**Delivery after Phase 4.** The editor delivers posting week 1 of the next month by its first day, then each following week at least one week before it posts. Confirm this turnaround with your editor; it sets the week 3 handoff date.
 
-**Monthly review overlap.** Stage 1 in week 1 replaces the last Saturday social review, so you do not run two reviews. It covers the full previous calendar month, for example 1 to 30 Nov when planning January.
+**Monthly review overlap.** Phase 1 replaces the last Saturday social review, so you do not run two reviews. It covers the full previous calendar month, for example 1 to 30 Nov when planning January.
 
 **Agency handoff.** When a stream's owner is "agency", stage 4 exports a Month Structure for that stream and stops. The agency details and produces it, and returns finished pieces into the same Plan rows by piece ID so results are measured the same way.
 
@@ -163,7 +163,7 @@ One Google Sheet, the Marketing Master, holds the whole system. It lives in its 
 
 - Zoho Social calendar shows what is actually scheduled to post.
 - A new "Marketing" calendar in Zoho Calendar (agreed 4 Dec) shows every planned piece by piece ID on its date, plus the four cycle deadlines (research lock, structure lock, editor handoff, delivery) and recording day. Use its monthly view, and toggle it on and off beside your work calendar.
-- Fallback if the connector cannot write to a named calendar: a month grid tab in the Master. Tested in Phase 1.
+- Fallback if the connector cannot write to a named calendar: a month grid tab in the Master. Tested in Rollout 1.
 
 ## Part A5: Knowledge layer
 
@@ -178,7 +178,7 @@ Four reference files give every run the same grounding, so you stop re-explainin
 
 **Format Library in practice.** When you or the research finds a reel that beat its creator's usual numbers, its transcript and a screenshot go through one prompt that turns it into a format template. The template keeps the structure and drops the topic and words. Scripts then use a template plus your topic, and a fidelity check confirms beat count and length stayed close.
 
-**Skill tidy up needed.** Your Systems Brain skills overlap (`founder-content`, `content-drafting`, `ics-content`, `marketing`, two `monthly-social-review` versions). The `seo-audit` skill still names intelliconnectsystems.com instead of intelliconnect.ae. Phase 1 consolidates these so each job has one skill.
+**Skill tidy up needed.** Your Systems Brain skills overlap (`founder-content`, `content-drafting`, `ics-content`, `marketing`, two `monthly-social-review` versions). The `seo-audit` skill still names intelliconnectsystems.com instead of intelliconnect.ae. Rollout 1 consolidates these so each job has one skill.
 
 ## Part A6: Definitions of done
 
@@ -188,7 +188,7 @@ Each checkpoint is done only when every line is true; the agent checks these its
 
 - Every active stream has its pieces for the whole month at the volume set in Control.
 - Every row has date, slot, channels, buyer profile, pillar, hook direction and status.
-- The structure is locked by day 14 and every piece has an editor handoff date in week 3.
+- The structure is locked by day 14 and every piece has an editor handoff date in Phase 3.
 - KNX pieces are within the cap; no theme repeats in the same week.
 - The Marketing calendar matches the Plan tab, entry for entry.
 
@@ -210,9 +210,9 @@ Each checkpoint is done only when every line is true; the agent checks these its
 - Every posted piece has its post IDs and a 7 day performance snapshot.
 - Stage 1 review written and linked to next month's recommendations.
 
-## Part A7: Phase 1, build and tool tests
+## Part A7: Rollout 1, build and tool tests
 
-Phase 1 is done when the system below exists, every tool has passed its manual test or has a written fallback, and January has run through all four weeks by hand. Nothing in Phase 1 runs on a schedule.
+Rollout 1 is done when the system below exists, every tool has passed its manual test or has a written fallback, and January has run through all four weeks by hand. Nothing in Rollout 1 runs on a schedule.
 
 **Build, in order**
 
@@ -243,9 +243,9 @@ Phase 1 is done when the system below exists, every tool has passed its manual t
 | Zoho Mail | Send the Gate 1 email and read your reply | Reply applied to the Recommendations tab |
 | Canva | Stays paused | No test |
 
-**Phase 1 exit test.** January runs weeks 1 to 4 with no structural fix needed, and every tool passes or has its fallback written down. Phase 2 starts only after that.
+**Rollout 1 exit test.** January runs weeks 1 to 4 with no structural fix needed, and every tool passes or has its fallback written down. Rollout 2 starts only after that.
 
-**Phase 1 build tracker.** One row per step, in order. Status values: Not started, In progress, Waiting on you, Done.
+**Rollout 1 build tracker.** One row per step, in order. Status values: Not started, In progress, Waiting on you, Done.
 
 | Step | What happens | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
@@ -260,24 +260,24 @@ Phase 1 is done when the system below exists, every tool has passed its manual t
 | 9 | Knowledge files, first versions: marketing context, rules, Hook Bank seeded from the review, 5 format templates | Me | Sun 13 Dec | Not started |
 | 10 | Recommendations and the January Month Structure; Gate 2 | Me, then you | Mon 14 Dec | Not started |
 | 11 | Production pack, Gate 3 on scripts, recording, editor handoff | Me, you, editor | Mon 21 Dec | Not started |
-| 12 | January week 1 delivered and scheduled; Gate 4 per piece | Editor, you | Thu 31 Dec | Not started |
+| 12 | January posting week 1 delivered and scheduled; Gate 4 per piece | Editor, you | Thu 31 Dec | Not started |
 | 13 | Runbook pages for weeks 1 to 4 and the skill tidy up | Me | Thu 31 Dec | Not started |
-| 14 | Phase 1 exit test | You | End of January | Not started |
+| 14 | Rollout 1 exit test | You | End of January | Not started |
 
-## Part B1: Phase 2, where the agent will sit
+## Part B1: Rollout 2, where the agent will sit
 
-Phase 2 is the Marketing agent, Wave 3 of your AI Agent Programme, so it follows that programme's rules. Hosting and the Telegram design wait for a brainstorm once Phase 1 passes. The options so far:
+Rollout 2 is the Marketing agent, Wave 3 of your AI Agent Programme, so it follows that programme's rules. Hosting and the Telegram design wait for a brainstorm once Rollout 1 passes. The options so far:
 
 | Question | Options | Notes |
 | --- | --- | --- |
 | Where it runs | Your iMac, as Claude Code jobs like the other internal agents; or your Hostinger VPS, bought for the WhatsApp agent | The VPS is always on; the iMac must stay awake. A Claude scheduled task in the cloud suits the read only stages |
 | How Telegram works | One central bot for every agent, locked to your chat ID; or one bot per agent | The programme already planned one central bot on n8n with one kill switch |
-| OneGTMLab patterns | Owner levers, two gates, two queues, results loop | Built into Phase 1: Control tab, rules and budget checks, "held for rules" and "needs your OK", week 1 review |
+| OneGTMLab patterns | Owner levers, two gates, two queues, results loop | Built into Rollout 1: Control tab, rules and budget checks, "held for rules" and "needs your OK", Phase 1 review |
 | Task lists | Ads, SEO and website tasks | Stay in Zoho project O-17; streams 6 and 9 read from it |
 
 ## Part B2: Agent stages
 
-The agent arrives in five stages once Phase 1 passes. Each stage starts only when the previous one meets its exit test, and every job starts at DRAFT and moves up the trust ladder only with your yes.
+The agent arrives in five stages once Rollout 1 passes. Each stage starts only when the previous one meets its exit test, and every job starts at DRAFT and moves up the trust ladder only with your yes.
 
 | Stage | What the agent does | Trust rung | Exit test before the next stage |
 | --- | --- | --- | --- |
@@ -295,9 +295,9 @@ You approve by replying in plain short commands, first by email and later on Tel
 
 | When | Channel | How your reply gets back |
 | --- | --- | --- |
-| Phase 1, now | Email to tariq.gooro@intelliconnect.ae, subject tagged with the month and gate | You reply; I apply it in the next working session |
-| Phase 2, stages 1 to 3 | Same email | A scheduled check reads your reply and applies it within an hour |
-| Phase 2, once the central bot is live | Telegram, the bot locked to your chat ID | n8n receives your message instantly and starts the next run |
+| Rollout 1, now | Email to tariq.gooro@intelliconnect.ae, subject tagged with the month and gate | You reply; I apply it in the next working session |
+| Rollout 2, stages 1 to 3 | Same email | A scheduled check reads your reply and applies it within an hour |
+| Rollout 2, once the central bot is live | Telegram, the bot locked to your chat ID | n8n receives your message instantly and starts the next run |
 | Not recommended | Claude Code's Telegram channel plugin | Needs a Claude session kept open; stops after a restart or sleep |
 
 **Reply commands**
@@ -315,14 +315,14 @@ You approve by replying in plain short commands, first by email and later on Tel
 
 ## Part B4: Tools, honest verdicts
 
-No new paid tool is needed. Composio covers the analytics Zoho Social cannot give, and every tool below gets a manual test in Phase 1 (Part A7).
+No new paid tool is needed. Composio covers the analytics Zoho Social cannot give, and every tool below gets a manual test in Rollout 1 (Part A7).
 
 | Job | Tool | Status | Verdict |
 | --- | --- | --- | --- |
 | Source of truth | Google Sheets and Drive | Connected, works | Use |
 | Publishing and scheduling | Zoho Social (in Zoho One) | Connected. Company Instagram shows "reconnect" | Keep. Reconnect the company Instagram first |
 | Post analytics | Composio: Instagram (3 accounts), LinkedIn, YouTube, Facebook | Instagram views, reach, saves and shares, LinkedIn post and page stats, company YouTube analytics confirmed. Facebook untested | Use for the results loop |
-| Founder YouTube analytics | Composio | Your channel is not connected | Connect in Phase 1 |
+| Founder YouTube analytics | Composio | Your channel is not connected | Connect in Rollout 1 |
 | TikTok analytics | Manual export | No connector | Monthly export into the Review tab |
 | Zoho Social analytics | Zoho Social connector | Likes and comments only | Publishing only |
 | Metricool | None | Not needed | Dropped 4 Dec |
@@ -334,12 +334,12 @@ No new paid tool is needed. Composio covers the analytics Zoho Social cannot giv
 | Marketing skills | Corey Haines Marketing Skills | Free | Take five; your rules override them |
 | SEO audits | Claude SEO | Free | Monthly audit of intelliconnect.ae |
 | LinkedIn checks | LinkedIn skills | Installed | Humanizer audit and hook extractor only |
-| Blog drafts | WordPress via Hostinger | Connected | Test draft saving in Phase 1 |
+| Blog drafts | WordPress via Hostinger | Connected | Test draft saving in Rollout 1 |
 | Calendar view | Zoho Calendar | Connected | Marketing calendar |
 | Approvals | Zoho Mail | Connected | Email now |
 | Carousels | Canva connector | Cannot set fonts or reliably apply brand colours | Paused |
 | Video editing, AI voice, AI footage | ElevenLabs, Runway, HeyGen | Not used | Skip. Your editor stays human |
-| Comment to DM automation | ManyChat | Not connected | Later idea, Phase 2 or beyond |
+| Comment to DM automation | ManyChat | Not connected | Later idea, Rollout 2 or beyond |
 
 ## Part B5: Guardrails
 
@@ -358,34 +358,34 @@ These rules hold in every phase and cannot be relaxed by the agent itself.
 
 ## Timeline: January planned in December
 
-December builds Phase 1 and runs January through it at the same time. Anything already recorded for December posts as it stands.
+December builds Rollout 1 and runs January through it at the same time. Anything already recorded for December posts as it stands.
 
 | When | What | Who |
 | --- | --- | --- |
-| Fri 4 to Mon 7 Dec | Week 1 for January: review 1 to 30 Nov across all accounts through Composio, plus market trends. Reconnect company Instagram in Zoho Social; connect founder YouTube in Composio | Me; you lock the view by 7 Dec |
+| Fri 4 to Mon 7 Dec | Phase 1 for January: review 1 to 30 Nov across all accounts through Composio, plus market trends. Reconnect company Instagram in Zoho Social; connect founder YouTube in Composio | Me; you lock the view by 7 Dec |
 | Mon 7 to Thu 10 Dec | Build the Master, Control tab, Marketing calendar and folder template; run the tool tests | Me, with your checks |
-| Tue 8 to Mon 14 Dec | Week 2: recommendations and the January structure | You lock it by 14 Dec |
-| Tue 15 to Mon 21 Dec | Week 3: scripts, recording, blog and LinkedIn drafts, editor handoff | You and the editor |
-| Tue 22 to Thu 31 Dec | Week 4: January week 1 material delivered and scheduled; knowledge files and runbook finished | Editor, then you per piece |
+| Tue 8 to Mon 14 Dec | Phase 2: recommendations and the January structure | You lock it by 14 Dec |
+| Tue 15 to Mon 21 Dec | Phase 3: scripts, recording, blog and LinkedIn drafts, editor handoff | You and the editor |
+| Tue 22 to Thu 31 Dec | Phase 4: January posting week 1 material delivered and scheduled; knowledge files and runbook finished | Editor, then you per piece |
 | January | Post January week by week; run weeks 1 to 4 for February | You and me |
-| End of January | Phase 1 exit test | You |
-| February onwards | Phase 2 brainstorm on hosting and Telegram, then agent stage 1 | Later |
+| End of January | Rollout 1 exit test | You |
+| February onwards | Rollout 2 brainstorm on hosting and Telegram, then agent stage 1 | Later |
 
-Week 4 falls over Christmas and New Year, so confirm the editor's availability for 22 to 31 Dec.
+Phase 4 falls over Christmas and New Year, so confirm the editor's availability for 22 to 31 Dec.
 
 ## Decisions locked on 4 Dec
 
 Every v1 decision is settled:
 
-1. **Phases.** Phase 1 system now; Phase 2 agent later.
-2. **Hosting.** Decided in the Phase 2 brainstorm: iMac or Hostinger VPS, one central bot or one per agent.
+1. **Phases.** Rollout 1 system now; Rollout 2 agent later.
+2. **Hosting.** Decided in the Rollout 2 brainstorm: iMac or Hostinger VPS, one central bot or one per agent.
 3. **Cadence.** Four weeks, one month ahead.
-4. **Monthly review.** Folds into week 1.
+4. **Monthly review.** Folds into Phase 1.
 5. **Calendar.** Marketing calendar in Zoho Calendar.
 6. **Volumes.** Blogs 1 to 2 a week; founder LinkedIn 1 to 2 a week; paid uses organic creatives from January to February.
 7. **Analytics.** Composio; no Metricool.
 8. **Master sheet.** Google Sheets.
-9. **Approvals.** Email now, Telegram in Phase 2.
+9. **Approvals.** Email now, Telegram in Rollout 2.
 10. **Company accounts.** Lean mode with the same editor; a separate editor and poster later.
 11. **January trial.** Runs now alongside the build.
 

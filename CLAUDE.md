@@ -15,6 +15,7 @@ The IntelliConnect Systems marketing system: design, rules, decisions, knowledge
 | Design, rules, decisions, knowledge, status | This repo: https://github.com/IntelliConnect-Systems/ics-marketing-system |
 | Data: results, plans, statuses, run log | Google Sheet "00 Marketing Master": https://docs.google.com/spreadsheets/d/1xXSO_EudSpsiAyzujKLI-lgRM99PxJSKHBBakY9EDZg/edit |
 | Files: research exports, production files | Google Drive folder "IntelliConnect Marketing System": https://drive.google.com/drive/folders/19sTaQiyCFk0DY8vDOfejmAsSR__-czdQ |
+| Process tracker: phases, gates, rollout steps | Zoho Projects "ICS Marketing System" (portal 880716882, project 2449564000001165003). Update task status at the end of every run |
 | Founder video production (shared with the editor) | Google Drive Founder Content folder and the editing tracker. Never share the Master or this repo with the editor |
 | Plan v2 frozen copy | Claude doc: https://claude.ai/artifact/U3mtwzmTPWSV9hU7kSJyZT (read only; this repo is the source of truth) |
 
@@ -35,4 +36,4 @@ The IntelliConnect Systems marketing system: design, rules, decisions, knowledge
 - Publishing: Zoho Social.
 - Research: Firecrawl.
 - Calendar: Zoho Calendar, dedicated Marketing calendar.
-- Approvals: email from tariq.gooro@intelliconnect.ae (Phase 1). Telegram in Phase 2.
+- Approvals: email from tariq.gooro@intelliconnect.ae (Rollout 1). Telegram in Rollout 2.

@@ -1,6 +1,6 @@
 # ICS Marketing System
 
-Single record of the IntelliConnect Systems marketing system. Phase 1 builds and runs the system by hand; Phase 2 adds the marketing agent on top.
+Single record of the IntelliConnect Systems marketing system. Rollout 1 builds and runs the system by hand; Rollout 2 adds the marketing agent on top.
 
 | Start with | Purpose |
 |---|---|
@@ -12,5 +12,5 @@ Single record of the IntelliConnect Systems marketing system. Phase 1 builds and
 | `runbook/` | What happens in each week of the monthly cycle |
 | `months/` | One folder per planned month: review summary, recommendations, retro |
 | `tests/tool_tests.md` | Pass or fail per tool, with dates |
-| `agent/` | Phase 2 agent, empty until Phase 1 passes |
+| `agent/` | Rollout 2 agent, empty until Rollout 1 passes |
 | `CHANGELOG.md` | One dated entry per working session |
