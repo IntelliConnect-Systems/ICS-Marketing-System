@@ -30,3 +30,4 @@ Each decision is numbered and dated. Change a decision only with Tariq's yes, an
 | D24 | 2026-12-05 | Every Short and reel goes out with the hook as its title, never a file name | Gate 1 (G7) |
 | D25 | 2026-12-05 | January paid test: the device list quote reel and the AC room reel run as Meta ads alongside the lead form campaign | Gate 1 (G8) |
 | D26 | 2026-12-05 | First January blog: what iConnect is and how it works | Gate 1 (G9): home iconnect 349 impressions at position 15 |
+| D27 | 2026-12-05 | Blogs go to WordPress through the AI Engine MCP connector as drafts under the Editor user claude.marketing. Tariq presses Publish. No publishing, plugin, theme or settings changes by Claude | WordPress tool test |

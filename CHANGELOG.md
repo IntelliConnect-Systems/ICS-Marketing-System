@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (WordPress)
+
+- Tariq installed AI Engine on live and connected it to claude.ai as an Editor user. WordPress draft test passed. Decision D27 added.
+
 ## 2026-12-05 (later)
 
 - Zoho Calendar test marked Pass after Tariq confirmed the Marketing calendar event.
