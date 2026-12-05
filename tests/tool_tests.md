@@ -17,7 +17,7 @@ Phase 1 passes only when every tool below passes or has a written fallback.
 | Meta Ads connector | Account spend for November | 2026-12-04 | Pass | |
 | Firecrawl | Trend and competitor search | 2026-12-05 | Pass | Instagram reel scrape costs 10 credits each |
 | Zoho Bigin | Deals by lead source for Sep to Nov | 2026-12-05 | Pass | |
-| Zoho Calendar | Event in the Marketing calendar | 2026-12-05 | Blocked | The Zoho Calendar connector can add, find and delete events but cannot create or list calendars. Tariq creates the Marketing calendar plus one test event; Claude then reads its calendar ID from the event |
+| Zoho Calendar | Event in the Marketing calendar | 2026-12-05 | Pending check | Added "Gate 2: January structure lock" (14 Dec, all day) with caluid group_950061712; Zoho returned caluid 7c83937387b5426096afe57bbe937fc1 in space 950061712. Tariq to confirm it shows in Marketing, not the work calendar |
 | Zoho Social | Schedule one founder and one company post | | Deferred to step 12 | Test with the first real January posts after Gate 4, instead of dummy posts; Company brand channels all token_active on 2026-12-05 (Facebook, X, LinkedIn page, Instagram, Google Business, YouTube, TikTok, WhatsApp) |
 | WordPress | Save a blog draft | 2026-12-05 | No route yet | Hostinger connector has no post endpoints; Composio has no WordPress toolkit. Options: Google Doc handoff, browser drafting in WP admin, or a WordPress connector Tariq sets up |
 | Zoho Mail | Gate email and reply | 2026-12-05 | Send: Pass; reply: pending | Gate 1 email sent from tariq.gooro@intelliconnect.ae |

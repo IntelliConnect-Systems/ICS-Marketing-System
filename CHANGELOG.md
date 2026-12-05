@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- Tariq created the Marketing calendar (group 950061712). First event added: Gate 2 on 14 Dec.
+
 - Step 7 started: Zoho Calendar connector cannot create calendars; no WordPress post route in the current connectors; Zoho Social test moved to step 12.
 
 - Gate 1 passed: Tariq replied "ok". Decisions D18 to D26 recorded; Gate 1 publishing rules added to rules.md; Recommendations tab marked Approved.
