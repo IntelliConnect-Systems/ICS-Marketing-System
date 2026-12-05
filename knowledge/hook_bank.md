@@ -31,6 +31,24 @@ Source: TikTok Studio export by Tariq, 2026-12-05. Verdict by views quartile.
 | 2026-09-24 | Your hallway light at 3am is either off or an interrogation. | 132 | 3 | 0 | Kill |
 | 2026-11-29 | A dead KNX panel does not mean a dead system. | 110 | 0 | 0 | Kill |
 
+## Founder, LinkedIn personal profile, Sep to Nov 2026
+
+Source: LinkedIn personal analytics export by Tariq, 2026-12-05. Impressions; opening words read from post links.
+
+| Date | Post | Format | Impressions | Verdict |
+|---|---|---|---|---|
+| 2026-09-22 | Most smart home instal… | Text | 429 | Double down |
+| 2026-10-06 | Most smart home instal… (repost) | Text | 425 | Double down |
+| 2026-09-24 | I won't put the same speaker… | Text | 307 | Double down |
+| 2026-09-17 | There is no such thing… | Text | 167 | Keep |
+| 2026-09-01 | Most smart home ready… | Text | 139 | Keep |
+| 2026-09-08 | Most smart home propos… | Text | 137 | Keep |
+| 2026-11-29 | KNX three levels reel | Video | 133 | Keep |
+| 2026-10-02 | AC room reel | Video | 76 | Kill |
+| 2026-10-05 | Five apps reel | Video | 65 | Kill |
+| 2026-11-28 | Device list quote reel | Video | 65 | Kill |
+| 2026-09-28 | Curious how many smart home systems… | Text | 53 | Kill |
+
 ## Company, Instagram @intelliconnect_systems, Sep to Oct 2026
 
 | Date | Hook (opening line) | Hook type | Topic | Reach | Verdict |
@@ -62,5 +80,6 @@ Source: TikTok Studio export by Tariq, 2026-12-05. Verdict by views quartile.
 - Specific scenes and named standards beat general statements on both accounts.
 - Saves are near zero everywhere: content gets watched, not kept.
 - The device list quote and the AC room hook lead on both Instagram and TikTok.
+- On LinkedIn, "Most smart home …" text posts that call out an industry habit beat reposted reels by three to six times.
 - Company LinkedIn reach is close to zero (4 to 99 impressions a post); the page audience is mostly India based IT staff.
 - The company account reaches about half of what the founder account reaches with similar hooks.

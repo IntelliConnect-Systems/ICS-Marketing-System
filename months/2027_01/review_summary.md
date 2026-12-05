@@ -16,6 +16,7 @@ Window: 1 Sep to 30 Nov 2026 (D14). Data: 129 posts in the Review tab of the Mas
 - TikTok @tariqgooro: 6 videos in the window, 110 to 362 views each; top "A quote built from a device list…" (362) and "Somewhere in your house, a room is being cooled for absolutely nobody" (204). Followers 12 on 5 Oct, 14 on 3 Dec.
 - LinkedIn IntelliConnect page: 20 posts from 1 Sep to 6 Oct, 4 to 99 impressions each, 3 reactions in total, 8 new followers. Followers skew to India based IT and engineering staff. Competitor Syncrow gained 612 followers from 21 posts in the same period.
 - TikTok @intelliconnectsystems: 9 videos, all in September, 327 to 460 views each. Account views: September 6,764, October 65, November 36. Followers 4 on 3 Dec. Views sit in a narrow band whatever the hook, which points to TikTok's baseline push for new posts rather than hook strength; reach collapsed once posting stopped.
+- LinkedIn Tariq Gooro (personal): 10,320 followers on 30 Nov, 25 new in the window. 2,145 impressions and 754 members reached across Sep to Nov. Text posts beat video: "Most smart home instal…" reached 429 and 425 impressions (posted twice) and "I won't put the same speaker…" 307, while the reels reposted to LinkedIn reached 58 to 133. Audience: Greater Sydney 26%, Melbourne 12%, Dubai 2%; IT services and recruiting lead the industries. The profile speaks mostly to Tariq's Australian corporate network, not UAE buyers.
 - The same hooks win on TikTok and Instagram: the device list quote and the AC room hook top both platforms.
 
 ## Leads (Zoho Bigin, pulled 2026-12-05)
@@ -39,8 +40,7 @@ Window: 1 Sep to 30 Nov 2026 (D14). Data: 129 posts in the Review tab of the Mas
 
 ## Still to add before Gate 1
 
-- Company YouTube titles.
-- LinkedIn post analytics for Tariq's personal profile.
+- Company YouTube titles (API quota).
 
 ## Research (step 5, first pass)
 
