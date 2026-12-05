@@ -31,6 +31,11 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 13 | Runbook pages for weeks 1 to 4; skill tidy up | Claude | Thu 31 Dec | Not started |
 | 14 | Rollout 1 exit test | Tariq | End of January | Not started |
 
+## Side work
+
+- December 2026 side batch (D36): 8 reels and 2 articles outside the cycle. See side_batches/2026_12/README.md. Tariq reviewing scripts.
+- January Phase 3 review batches now in Zoho Projects: batch 2 LinkedIn by 23 Dec, batch 3 blogs and Google Business by 28 Dec.
+
 ## Blockers
 
 - LinkedIn: company page and personal post analytics both wait on LinkedIn approving the IntelliConnect LinkedIn app (Community Management API). When it is approved, the Composio auth config needs r_organization_admin, r_organization_social and r_member_postAnalytics. Tariq exports personal post stats in the meantime.

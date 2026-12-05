@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 (December side batch)
+
+- December side batch created: 8 reel scripts (Drive doc), 2 articles as WordPress drafts 278 and 279, image prompts doc. Copies in side_batches/2026_12.
+- Decisions D33 to D36: review method, article images, Founder Content folder structure, side batch scope.
+- Zoho Projects: review tasks added for January batches 2 and 3.
+
 ## 2026-12-05 (Phases and tracker)
 
 - Terminology: monthly cycle is Phase 1 to 4; build stages are Rollout 1 and 2 (D30). Docs updated; decision log keeps original wording.
