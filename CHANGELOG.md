@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (late)
+
+- Founder Content Dec 2026, 2 Raw & Briefs: created one subfolder per reel (D01_wifi to D08_handover_pack) and moved each editor brief into its folder. Raw footage goes into the same subfolder. D35 updated so January follows the same layout.
+
 ## 2026-12-05 (December production files)
 
 - On Tariq's instruction, the December items in the TG Editor Tracker (NC series) were replaced with D01 to D08; old rows backed up in side_batches/2026_12.
