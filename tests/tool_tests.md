@@ -11,13 +11,13 @@ Phase 1 passes only when every tool below passes or has a written fallback.
 | Composio Facebook | Page posts with views for both pages | 2026-12-04 | Pass | Unique viewer metric returns 0; use views |
 | Composio YouTube | Per video analytics, both channels | 2026-12-05 | Pass | Video titles work for the founder channel; the company channel's Data API quota ran out |
 | Composio LinkedIn | Company page and share stats | 2026-12-04 | Fail | 403, missing admin scope. Reconnect needed |
-| LinkedIn personal post stats | Manual export | | Pending | No API route |
-| TikTok | Composio TikTok: list videos with stats | | Pending | Connection started 2026-12-05; manual export is the fallback |
+| LinkedIn personal post stats | Composio LinkedIn memberCreatorPostAnalytics | 2026-12-05 | Fail | 403: needs r_member_postAnalytics, which comes with the Community Management API app. Manual export until approved |
+| TikTok | TikTok Studio export, both accounts | 2026-12-05 | Pass | Composio TikTok deferred by Tariq; follower demographics empty under 100 followers |
 | Search Console via Composio | Queries for sc-domain:intelliconnect.ae | 2026-12-04 | Pass | |
 | Meta Ads connector | Account spend for November | 2026-12-04 | Pass | |
 | Firecrawl | Trend and competitor search | 2026-12-05 | Pass | Instagram reel scrape costs 10 credits each |
 | Zoho Bigin | Deals by lead source for Sep to Nov | 2026-12-05 | Pass | |
 | Zoho Calendar | Event in the Marketing calendar | | Pending | Step 7 |
-| Zoho Social | Schedule one founder and one company post | | Pending | Reconnect company Instagram first |
+| Zoho Social | Schedule one founder and one company post | | Pending | Company brand channels all token_active on 2026-12-05 (Facebook, X, LinkedIn page, Instagram, Google Business, YouTube, TikTok, WhatsApp) |
 | WordPress | Save a blog draft | | Pending | Step 7 |
 | Zoho Mail | Gate email and reply | | Pending | Step 7 |

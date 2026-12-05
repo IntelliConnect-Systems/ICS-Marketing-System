@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- Step 3 closed except LinkedIn. Verified all company channels active in Zoho Social. Personal LinkedIn analytics tested through Composio: blocked (needs r_member_postAnalytics from the pending LinkedIn app). TikTok Composio connection deferred.
+
 - Added company TikTok (9 videos, September) to the Review tab; 3 export files saved to the 1 Review folder.
 
 - Added founder TikTok (6 videos) and company LinkedIn (20 posts) to the Review tab from Tariq's exports; exports saved in 02 Months › 2027_01 January › 1 Review. Two research rows added (LinkedIn competitor benchmark, page audience).
