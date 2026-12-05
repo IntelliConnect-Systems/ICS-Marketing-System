@@ -18,6 +18,19 @@ Source: Composio, Instagram Graph API, pulled 2026-12-04. Full rows in the Revie
 | 2026-10-07 | Nine rooms, nine identical speakers. That's not a sound system, that's a wasted budget. | Contrarian callout | Audio | 54 | 0 | 1 | Keep |
 | 2026-09-28 | Most smart home conversations stop at does it work. | Contrarian callout | Reliability | 63 | 0 | 0 | Kill |
 
+## Founder, TikTok @tariqgooro, Sep to Nov 2026
+
+Source: TikTok Studio export by Tariq, 2026-12-05. Verdict by views quartile.
+
+| Date | Hook (opening line) | Views | Likes | Shares | Verdict |
+|---|---|---|---|---|---|
+| 2026-11-28 | A quote built from a device list assumes how you live. | 362 | 7 | 1 | Double down |
+| 2026-10-02 | Somewhere in your house, a room is being cooled for absolutely nobody. | 204 | 2 | 0 | Double down |
+| 2026-09-28 | Most smart home conversations stop at does it work. | 165 | 2 | 0 | Keep |
+| 2026-10-05 | Five apps to run one house isn't smart, it's a part time job. | 163 | 1 | 0 | Keep |
+| 2026-09-24 | Your hallway light at 3am is either off or an interrogation. | 132 | 3 | 0 | Kill |
+| 2026-11-29 | A dead KNX panel does not mean a dead system. | 110 | 0 | 0 | Kill |
+
 ## Company, Instagram @intelliconnect_systems, Sep to Oct 2026
 
 | Date | Hook (opening line) | Hook type | Topic | Reach | Verdict |
@@ -48,4 +61,6 @@ Source: Composio, Instagram Graph API, pulled 2026-12-04. Full rows in the Revie
 
 - Specific scenes and named standards beat general statements on both accounts.
 - Saves are near zero everywhere: content gets watched, not kept.
+- The device list quote and the AC room hook lead on both Instagram and TikTok.
+- Company LinkedIn reach is close to zero (4 to 99 impressions a post); the page audience is mostly India based IT staff.
 - The company account reaches about half of what the founder account reaches with similar hooks.

@@ -11,6 +11,12 @@ Window: 1 Sep to 30 Nov 2026 (D14). Data: 129 posts in the Review tab of the Mas
 - YouTube: founder channel top video 415 views ("TG-010 27-09-2026"); company channel top video 217 views. Four of six founder Shorts went out with file names as titles (for example "TG-010 27-09-2026", "1127 TARI 12"). Company titles pending (API quota).
 - Meta Ads, ICS Ad Account: AED 2,784.51 spent in November.
 
+## TikTok and LinkedIn (exports by Tariq, 2026-12-05)
+
+- TikTok @tariqgooro: 6 videos in the window, 110 to 362 views each; top "A quote built from a device list…" (362) and "Somewhere in your house, a room is being cooled for absolutely nobody" (204). Followers 12 on 5 Oct, 14 on 3 Dec.
+- LinkedIn IntelliConnect page: 20 posts from 1 Sep to 6 Oct, 4 to 99 impressions each, 3 reactions in total, 8 new followers. Followers skew to India based IT and engineering staff. Competitor Syncrow gained 612 followers from 21 posts in the same period.
+- The same hooks win on TikTok and Instagram: the device list quote and the AC room hook top both platforms.
+
 ## Leads (Zoho Bigin, pulled 2026-12-05)
 
 - 48 new deals created 1 Sep to 30 Nov: 43 from Meta paid ads, 2 referrals, 1 other, 2 with no source.
@@ -33,8 +39,8 @@ Window: 1 Sep to 30 Nov 2026 (D14). Data: 129 posts in the Review tab of the Mas
 ## Still to add before Gate 1
 
 - Company YouTube titles.
-- LinkedIn post analytics (manual export) and company page stats (after reconnect).
-- TikTok export for both accounts.
+- LinkedIn post analytics for Tariq's personal profile.
+- TikTok for the company account (if it exists).
 
 ## Research (step 5, first pass)
 

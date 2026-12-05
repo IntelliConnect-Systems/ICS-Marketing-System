@@ -17,8 +17,8 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 |---|---|---|---|---|
 | 1 | Marketing System folder and Marketing Master skeleton: seven tabs, Control filled | Claude | Sat 5 Dec | Done |
 | 2 | Data access check: Instagram x3, Facebook, YouTube, Meta Ads, Search Console, LinkedIn | Claude | Sat 5 Dec | Done, except LinkedIn (needs reconnect) |
-| 3 | Access fixes: reconnect company Instagram in Zoho Social; connect founder YouTube in Composio (done); reconnect LinkedIn in Composio with company page admin rights; export Sep to Nov TikTok for both accounts; export Sep to Nov LinkedIn post analytics for Tariq's profile | Tariq | Sat 5 Dec | In progress: LinkedIn waiting on LinkedIn app approval; LinkedIn exports coming; TikTok connect link sent (Composio has TikTok); founder YouTube done |
-| 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | In progress: Instagram, Facebook, YouTube and Bigin leads in; LinkedIn and TikTok waiting on step 3 |
+| 3 | Access fixes: reconnect company Instagram in Zoho Social; connect founder YouTube in Composio (done); reconnect LinkedIn in Composio with company page admin rights; export Sep to Nov TikTok for both accounts; export Sep to Nov LinkedIn post analytics for Tariq's profile | Tariq | Sat 5 Dec | In progress: company LinkedIn and founder TikTok exports received; personal LinkedIn export outstanding; LinkedIn app approval pending; TikTok Composio link sent; company Instagram reconnect in Zoho Social outstanding |
+| 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | Done, except Tariq's personal LinkedIn post stats and company YouTube titles |
 | 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Done, first pass (13 findings) |
 | 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Not started |
 | 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | Not started |
@@ -38,7 +38,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Next actions
 
-1. Add LinkedIn and TikTok data once Tariq finishes step 3; close step 4.
+1. Add Tariq's personal LinkedIn post stats when exported.
 2. Prepare the Gate 1 pack: review summary plus proposed January themes, sent by email for Tariq's yes by Mon 7 Dec.
 3. Start step 7 tool tests (Zoho Calendar, WordPress draft, Zoho Mail).
 

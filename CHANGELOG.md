@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- Added founder TikTok (6 videos) and company LinkedIn (20 posts) to the Review tab from Tariq's exports; exports saved in 02 Months › 2027_01 January › 1 Review. Two research rows added (LinkedIn competitor benchmark, page audience).
+
 - D16 editor turnaround 2 to 4 days; D17 Organic Social lead source. LinkedIn company access waits on LinkedIn app approval. TikTok connection started in Composio, replacing the manual export if it completes.
 
 - Repo moved from tariqgooro to the IntelliConnect-Systems organisation: https://github.com/IntelliConnect-Systems/ics-marketing-system
