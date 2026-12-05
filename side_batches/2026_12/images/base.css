@@ -5,5 +5,5 @@ body{width:1600px;height:900px;font-family:Montserrat;background:#F5F5F5;color:#
 h1{font-weight:700;font-size:44px;color:#231F20;margin-top:10px}
 .rule{width:90px;height:4px;background:#CB9736;margin-top:18px}
 .foot{position:absolute;left:70px;bottom:34px;font-size:16px;color:#888;letter-spacing:1px}
-.brand{position:absolute;right:70px;bottom:30px;font-weight:700;font-size:18px;color:#231F20;letter-spacing:2px}
+.brand{position:absolute;right:70px;bottom:30px;font-weight:700;font-size:20px;color:#231F20;letter-spacing:0.5px}
 .brand span{color:#CB9736}

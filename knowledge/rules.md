@@ -13,6 +13,7 @@ Every piece of text the system produces passes these checks. A piece that fails 
 ## Naming
 
 - The automation platform is "iConnect" or "iConnect Hub" in anything external. Never "Home Assistant".
+- The company name is "IntelliConnect Systems" in proper case (capital I, C and S) on every graphic, wordmark and sign off. Never "INTELLICONNECT" or "IntelliConnect" alone.
 - Website is intelliconnect.ae.
 
 ## Founder hooks
