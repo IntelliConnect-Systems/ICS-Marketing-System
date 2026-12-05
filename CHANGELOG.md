@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (later)
+
+- Zoho Calendar test marked Pass after Tariq confirmed the Marketing calendar event.
+- WordPress access rechecked: no post creation route in any connector. Route choice sent to Tariq.
+
 ## 2026-12-05
 
 - Tariq created the Marketing calendar (group 950061712). First event added: Gate 2 on 14 Dec.

@@ -21,7 +21,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | Done (company YouTube titles still pending on API quota) |
 | 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Done, first pass (13 findings) |
 | 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Done: "ok" on 5 Dec, all as recommended (D18 to D26) |
-| 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | In progress: Drive and Mail pass; Calendar waits on Tariq creating the calendar; WordPress needs a route choice; Zoho Social moved to step 12 |
+| 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | In progress: Drive and Mail pass; Calendar pass (Tariq confirmed); WordPress needs a route choice; Zoho Social moved to step 12 |
 | 8 | Marketing calendar in Zoho Calendar with the January cycle deadlines | Claude | Thu 10 Dec | Not started |
 | 9 | Knowledge files, first versions: context, rules, Hook Bank, 5 format templates | Claude | Sun 13 Dec | In progress: rules and Hook Bank seeded |
 | 10 | Recommendations and the January Month Structure; Gate 2 | Claude, then Tariq | Mon 14 Dec | Not started |
@@ -40,7 +40,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 ## Next actions
 
 2. Build the January Month Structure in the Plan tab (step 10) and the first knowledge files (step 9).
-3. Finish step 7 once the Marketing calendar exists and the WordPress route is chosen.
+3. Finish step 7 once the WordPress route is chosen.
 
 ## Open questions for Tariq
 
