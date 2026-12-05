@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (A1 images)
+
+- Article A1 (WordPress draft 278): Canva AI featured image (media 287, labelled AI generated, not client work), 3 brand graphics built in HTML and rendered (media 280, 281, 282), Sources section with 4 verified links (NIST, TP-Link, eero, FBI). Graphic sources kept in side_batches/2026_12/images. A2 waits for Tariq's approval of the look.
+
 ## 2026-12-05 (late)
 
 - Founder Content Dec 2026, 2 Raw & Briefs: created one subfolder per reel (D01_wifi to D08_handover_pack) and moved each editor brief into its folder. Raw footage goes into the same subfolder. D35 updated so January follows the same layout.

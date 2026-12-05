@@ -1,0 +1,9 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1600px;height:900px;font-family:Montserrat;background:#F5F5F5;color:#444;position:relative;overflow:hidden}
+.top{position:absolute;left:70px;top:56px;right:70px}
+.kicker{font-weight:700;font-size:18px;letter-spacing:4px;color:#CB9736;text-transform:uppercase}
+h1{font-weight:700;font-size:44px;color:#231F20;margin-top:10px}
+.rule{width:90px;height:4px;background:#CB9736;margin-top:18px}
+.foot{position:absolute;left:70px;bottom:34px;font-size:16px;color:#888;letter-spacing:1px}
+.brand{position:absolute;right:70px;bottom:30px;font-weight:700;font-size:18px;color:#231F20;letter-spacing:2px}
+.brand span{color:#CB9736}
