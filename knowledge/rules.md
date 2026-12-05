@@ -24,6 +24,13 @@ Every piece of text the system produces passes these checks. A piece that fails 
 - KNX cap: no more than 2 of any 15 piece batch centre on KNX.
 - Do not claim a long running Australian smart home business or many homes delivered.
 
+## Reel scripts (D37, from the December review)
+
+- Close on a comment question ("Tell us in the comments.") or a save line ("Save this before ..."). One wording for the comment ask.
+- The consultation CTA goes in every caption ("Request a Free Consultation, link in bio.") and on the end card. Speak it only where it fits naturally: a reel about a new system, an offer, or a problem the viewer would hire us to fix.
+- Use spoken bridges between sections ("Here is how it should work", "So what is the fix?", "And finally") so the script sounds like Tariq talking, not a list being read.
+- Show the everyday frustration in concrete detail (the muted camera alerts, the extenders, the bird on the wall) before the fix.
+
 ## Posting
 
 - Posting window: 7 to 9 PM Dubai time.

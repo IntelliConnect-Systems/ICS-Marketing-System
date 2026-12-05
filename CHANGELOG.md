@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 (Script style v2)
+
+- December scripts v2 saved after Tariq's edits plus four fixes. Teleprompter files, editor briefs and posting sets generated, not yet uploaded.
+- January scripts v2 with the same style (D37); Plan tab and Gate 3 task now link to v2. knowledge/rules.md gains reel script rules.
+- Found the TG Editor Tracker lists unposted pieces (TG-025 to TG-036 in revisions or with the editor) and a planned NC series for December. Several overlap with December and January topics. Raised with Tariq before uploading anything to the shared Founder Content folder.
+
 ## 2026-12-05 (December side batch)
 
 - December side batch created: 8 reel scripts (Drive doc), 2 articles as WordPress drafts 278 and 279, image prompts doc. Copies in side_batches/2026_12.
