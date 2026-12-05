@@ -2,6 +2,9 @@
 
 ## 2026-12-05
 
+- Step 4: founder YouTube titles added to the Review tab; Bigin leads by source for Sep to Nov added to the review summary (43 of 48 from Meta ads, none credited to organic social).
+- Step 5 first pass: 13 research findings written to the Research tab (Firecrawl, Search Console, Bigin).
+
 - Created this repo as the source of truth (D15). Seeded `CLAUDE.md`, `STATUS.md`, `docs/plan.md` (from plan v2), `docs/decisions.md`, knowledge files, the Sep to Nov review summary and tool test results.
 - Review window set to 1 Sep to 30 Nov 2026 (D14). 129 posts written to the Review tab of the Master.
 

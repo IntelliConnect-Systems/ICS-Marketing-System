@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05
+Last updated: 2026-12-05 (06:20)
 
 ## Where we are
 
@@ -18,8 +18,8 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 1 | Marketing System folder and Marketing Master skeleton: seven tabs, Control filled | Claude | Sat 5 Dec | Done |
 | 2 | Data access check: Instagram x3, Facebook, YouTube, Meta Ads, Search Console, LinkedIn | Claude | Sat 5 Dec | Done, except LinkedIn (needs reconnect) |
 | 3 | Access fixes: reconnect company Instagram in Zoho Social; connect founder YouTube in Composio (done); reconnect LinkedIn in Composio with company page admin rights; export Sep to Nov TikTok for both accounts; export Sep to Nov LinkedIn post analytics for Tariq's profile | Tariq | Sat 5 Dec | In progress |
-| 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | In progress: social data in; YouTube titles, LinkedIn, TikTok and Bigin leads to add |
-| 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Not started |
+| 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | In progress: Instagram, Facebook, YouTube and Bigin leads in; LinkedIn and TikTok waiting on step 3 |
+| 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Done, first pass (13 findings) |
 | 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Not started |
 | 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | Not started |
 | 8 | Marketing calendar in Zoho Calendar with the January cycle deadlines | Claude | Thu 10 Dec | Not started |
@@ -33,14 +33,15 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 ## Blockers
 
 - LinkedIn: Composio connection lacks company page admin rights (403). Tariq to reconnect.
-- YouTube video titles: YouTube Data API daily quota reached on 4 Dec. Retry on 5 Dec.
+- Company YouTube titles: the company channel's Data API quota is still exhausted. Retry on 6 Dec.
 
 ## Next actions
 
-1. Pull YouTube titles and Bigin leads by source for Sep to Nov; finish step 4.
-2. Run step 5 research with Firecrawl into the Research tab.
-3. Write `months/2027_01/review_summary.md` final version for Gate 1.
+1. Add LinkedIn and TikTok data once Tariq finishes step 3; close step 4.
+2. Prepare the Gate 1 pack: review summary plus proposed January themes, sent by email for Tariq's yes by Mon 7 Dec.
+3. Start step 7 tool tests (Zoho Calendar, WordPress draft, Zoho Mail).
 
 ## Open questions for Tariq
 
 - Editor turnaround and availability over 22 to 31 Dec.
+- Add an Organic Social option to the Bigin Lead Source field so content can be credited with leads?
