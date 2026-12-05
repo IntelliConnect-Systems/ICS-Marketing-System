@@ -24,7 +24,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | In progress: Drive and Mail pass; Calendar pass (Tariq confirmed); WordPress pass via AI Engine MCP connector; Zoho Social moved to step 12 |
 | 8 | Marketing calendar in Zoho Calendar with the January cycle deadlines | Claude | Thu 10 Dec | Not started |
 | 9 | Knowledge files, first versions: context, rules, Hook Bank, 5 format templates | Claude | Sun 13 Dec | In progress: rules and Hook Bank seeded |
-| 10 | Recommendations and the January Month Structure; Gate 2 | Claude, then Tariq | Mon 14 Dec | Not started |
+| 10 | Recommendations and the January Month Structure; Gate 2 | Claude, then Tariq | Mon 14 Dec | In progress: 35 pieces in the Plan tab, waiting on Tariq's Gate 2 lock (months/2027_01/gate_2.md) |
 | 11 | Production pack, Gate 3 on scripts, recording, editor handoff | Claude, Tariq, editor | Mon 21 Dec | Not started |
 | 12 | January week 1 delivered and scheduled; Gate 4 per piece | Editor, Tariq | Thu 31 Dec | Not started |
 | 13 | Runbook pages for weeks 1 to 4; skill tidy up | Claude | Thu 31 Dec | Not started |

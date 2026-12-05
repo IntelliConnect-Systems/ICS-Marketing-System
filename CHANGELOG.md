@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (Month Structure)
+
+- January Month Structure built in the Plan tab: 35 pieces across FV, CS, FL, CL, WB, GB, SE, PD. Control B21 set to themes T1 to T4. Gate 2 pack in months/2027_01/gate_2.md.
+- WordPress test draft 276 trash request waits on Tariq approval in AI Engine.
+
 ## 2026-12-05 (WordPress)
 
 - Tariq installed AI Engine on live and connected it to claude.ai as an Editor user. WordPress draft test passed. Decision D27 added.
