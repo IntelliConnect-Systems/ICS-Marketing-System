@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (December production files)
+
+- On Tariq's instruction, the December items in the TG Editor Tracker (NC series) were replaced with D01 to D08; old rows backed up in side_batches/2026_12.
+- Uploaded 8 teleprompter files, 8 editor briefs and 8 posting sets to Founder Content / Dec 2026 (folder was empty, nothing overwritten).
+
 ## 2026-12-05 (Script style v2)
 
 - December scripts v2 saved after Tariq's edits plus four fixes. Teleprompter files, editor briefs and posting sets generated, not yet uploaded.

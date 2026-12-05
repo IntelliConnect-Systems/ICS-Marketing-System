@@ -6,7 +6,7 @@ A one off batch run outside the monthly cycle, at Tariq's request on 5 Dec 2026,
 
 | Item | Where | Status |
 |---|---|---|
-| 8 founder reel scripts D1 to D8 | Drive `2026_12_December_side_batch` (folder 1t8_Apm-ZQl0vjaxV8yzihXvgsns03lMj), doc 104ewvg9KNnyRSEzIzvZBD0IxwNvL1q4SG9cPh_JdI1o; copy here as reel_scripts_v1.md | v2 done 5 Dec (doc 1_deB9rxaIDN8IRiGaG3lG59B06uxRNFSVxtcwzgYs98); data in reel_data_v2.py. Production files held pending the overlap check with the editor tracker |
+| 8 founder reel scripts D1 to D8 | Drive `2026_12_December_side_batch` (folder 1t8_Apm-ZQl0vjaxV8yzihXvgsns03lMj), doc 104ewvg9KNnyRSEzIzvZBD0IxwNvL1q4SG9cPh_JdI1o; copy here as reel_scripts_v1.md | v2 done 5 Dec (doc 1_deB9rxaIDN8IRiGaG3lG59B06uxRNFSVxtcwzgYs98); data in reel_data_v2.py. Production files in Founder Content / Dec 2026 (1 Scripts, 2 Raw & Briefs, 4 Post). Editor tracker rows 24 to 31 now D01 to D08; replaced NC rows backed up in editor_tracker_nc_rows_replaced.md |
 | A1 Smart Home Wi Fi in UAE Villas | WordPress draft 278, category Reliability | Draft ready; images to add |
 | A2 Smart Home Handover Pack checklist | WordPress draft 279, category After handover | Draft ready; images to add |
 | Image prompts | Drive doc 1k_VSwMZeB_FUZdePm49pZlAJyOHmWk_MZ1W53lPpWvg | Reference |

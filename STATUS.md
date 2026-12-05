@@ -33,7 +33,8 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Side work
 
-- December 2026 side batch (D36): 8 reels and 2 articles outside the cycle. See side_batches/2026_12/README.md. Tariq reviewing scripts.
+- December 2026 side batch (D36): 8 reels and 2 articles outside the cycle. See side_batches/2026_12/README.md. Scripts v2 done; teleprompter files, editor briefs and posting sets in Founder Content / Dec 2026; editor tracker updated. Next: recording Mon 7 or Tue 8, then raws to the editor after Tariq's yes; article images.
+- Lesson: Phase 1 review must read the TG Editor Tracker for recorded but unposted pieces, not only posted results (found 5 Dec: TG-025 to TG-036 still in revisions or with the editor).
 - January Phase 3 review batches now in Zoho Projects: batch 2 LinkedIn by 23 Dec, batch 3 blogs and Google Business by 28 Dec.
 
 ## Blockers
