@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- Repo moved from tariqgooro to the IntelliConnect-Systems organisation: https://github.com/IntelliConnect-Systems/ics-marketing-system
+
 - Step 4: founder YouTube titles added to the Review tab; Bigin leads by source for Sep to Nov added to the review summary (43 of 48 from Meta ads, none credited to organic social).
 - Step 5 first pass: 13 research findings written to the Research tab (Firecrawl, Search Console, Bigin).
 

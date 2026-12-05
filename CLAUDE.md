@@ -12,7 +12,7 @@ The IntelliConnect Systems marketing system: design, rules, decisions, knowledge
 
 | What | Where |
 |---|---|
-| Design, rules, decisions, knowledge, status | This repo |
+| Design, rules, decisions, knowledge, status | This repo: https://github.com/IntelliConnect-Systems/ics-marketing-system |
 | Data: results, plans, statuses, run log | Google Sheet "00 Marketing Master": https://docs.google.com/spreadsheets/d/1xXSO_EudSpsiAyzujKLI-lgRM99PxJSKHBBakY9EDZg/edit |
 | Files: research exports, production files | Google Drive folder "IntelliConnect Marketing System": https://drive.google.com/drive/folders/19sTaQiyCFk0DY8vDOfejmAsSR__-czdQ |
 | Founder video production (shared with the editor) | Google Drive Founder Content folder and the editing tracker. Never share the Master or this repo with the editor |
