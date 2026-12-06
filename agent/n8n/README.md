@@ -1,15 +1,15 @@
 # n8n: ICS Marketing bot listener
 
-`ics_marketing_bot_listener.json` gives instant replies to Tariq's taps and messages on @ics_marketing_system_bot and logs each one to the Master **Approvals** tab.
+Live workflow: "ICS Marketing bot listener" (id IVmuy5W8N6jz5jRy) on automation.intelliconnect.ae, personal project of Tariq. Built through the n8n MCP on 6 Dec 2026. `ics_marketing_bot_listener.json` is the older import file (Google Sheets version) and is kept for reference only.
 
-Flow: Telegram Trigger, then Decide (code: acts only on chat 5850682834, keeps the pending change ID in workflow static data), then two branches:
-- Row, then Log to Approvals tab (Google Sheets append: Time, Approval ID, Action, Text, Telegram message ID, Source, Processed).
-- Button tap: Answer tap (toast), then Approve: Mark approved (edit message, buttons removed); Change: Ask for change. Text message: Confirm message.
+Flow: Telegram Trigger (message, callback_query; user ID 5850682834 only), then Decide (code: keeps the pending change ID in workflow static data), then Log approval (n8n Data Table insert), then:
+- Button tap: Answer tap (toast), then Approve: Mark approved (edits the message, buttons removed); Change: Ask for change.
+- Text message: Confirm message.
 
-Setup on automation.intelliconnect.ae:
-1. Import the file (Workflows, Import from file).
-2. Credential "ICS Marketing Bot" (Telegram API, bot token) on the trigger and the four Telegram nodes.
-3. Google Sheets credential with access to the 00 Marketing Master on "Log to Approvals tab".
-4. Activate. Activation registers the Telegram webhook; from then on TELEGRAM_GET_UPDATES through Composio stops working. Sending through Composio still works.
+Log: n8n Data Table `ics_marketing_approvals` (id gig3ET8B7uol0YTk). Columns: time, approval_id, action, text, telegram_message_id, source, processed. Chosen over the Master Approvals tab so no Google credential is needed in n8n. The Approvals tab stays as the mirror the agent writes after it processes rows.
 
-Agent rule: read new rows from the Approvals tab where Processed is No, apply them, set Processed to Yes with the run date.
+Setup:
+1. Credential "ICS Marketing Bot" (Telegram API, bot token from @BotFather) on the trigger and the four Telegram nodes. Tariq enters the token in the n8n UI; it never goes in chat or this repo.
+2. Publish. Publishing registers the Telegram webhook; from then on TELEGRAM_GET_UPDATES through Composio stops working. Sending through Composio still works.
+
+Agent rule: read data table rows where processed is No (n8n MCP get_data_table_rows), apply them, then set processed to Yes and mirror the row to the Master Approvals tab.

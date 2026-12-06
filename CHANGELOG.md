@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (n8n listener live build)
+
+- Built "ICS Marketing bot listener" (IVmuy5W8N6jz5jRy) directly in n8n through the MCP, logging to the n8n data table ics_marketing_approvals. Waiting for Tariq to add the Telegram credential, then publish and test.
+
 ## 2026-12-06 (n8n listener)
 
 - Added the Approvals tab to the Master and the n8n workflow agent/n8n/ics_marketing_bot_listener.json for instant bot replies. Waiting for Tariq to import, add credentials and activate.
