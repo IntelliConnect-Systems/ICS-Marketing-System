@@ -1,0 +1,23 @@
+<html><head><link rel="stylesheet" href="base2.css"><style>
+.row{position:absolute;left:70px;right:70px;background:rgba(255,255,255,.04);border:1px solid #3d3739;border-radius:6px;padding:26px 34px}
+.r1{top:215px}.r2{top:520px}
+.row h2{font-weight:700;font-size:24px;color:#fff}
+.row .sub{font-size:16px;margin-top:4px;color:#bdb5aa}
+.chain{display:flex;align-items:center;margin-top:22px}
+.node{width:150px;height:84px;background:#2f2a2b;border:1px solid #CB9736;color:#fff;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.node .b{width:110px;height:10px;background:#444;border-radius:5px;margin-top:10px;overflow:hidden}
+.node .b i{display:block;height:100%;background:#CB9736}
+.link{flex:1;height:0;margin:0 10px;position:relative}
+.wifi{border-top:4px dashed #D8AF64}
+.cable{border-top:6px solid #CB9736}
+.link span{position:absolute;top:-30px;width:100%;text-align:center;font-size:14px;font-weight:700;color:#bdb5aa}
+</style></head><body><svg class="tex" width="1600" height="900"><defs><pattern id="c" width="160" height="160" patternUnits="userSpaceOnUse"><path d="M0 40h50v40h60M110 80v50h50M20 160v-40h40M80 0v30h40v-20" stroke="#D8AF64" stroke-width="2" fill="none"/><circle cx="50" cy="40" r="4" fill="#D8AF64"/><circle cx="110" cy="80" r="4" fill="#D8AF64"/><circle cx="60" cy="120" r="4" fill="#D8AF64"/><circle cx="120" cy="10" r="4" fill="#D8AF64"/></pattern></defs><rect width="1600" height="900" fill="url(#c)"/></svg>
+
+<div class="top"><div class="kicker">Backhaul</div><h1>Wireless mesh versus cabled backhaul</h1><div class="rule"></div></div>
+<div class="row r1"><h2>Wireless backhaul</h2><div class="sub">Each unit relays the one before it. Speed falls with every hop.</div>
+<div class="chain"><div class="node">Rack<div class="b"><i style="width:100%"></i></div></div><div class="link wifi"><span>Wi Fi hop</span></div><div class="node">Unit 1<div class="b"><i style="width:65%"></i></div></div><div class="link wifi"><span>Wi Fi hop</span></div><div class="node">Unit 2<div class="b"><i style="width:38%"></i></div></div><div class="link wifi"><span>Wi Fi hop</span></div><div class="node">Unit 3<div class="b"><i style="width:18%"></i></div></div></div></div>
+<div class="row r2"><h2>Cabled backhaul</h2><div class="sub">Every access point connects straight back to the rack. Every zone gets full strength.</div>
+<div class="chain"><div class="node">Rack<div class="b"><i style="width:100%"></i></div></div><div class="link cable"><span>Cable</span></div><div class="node">AP 1<div class="b"><i style="width:100%"></i></div></div><div class="link cable"><span>Cable</span></div><div class="node">AP 2<div class="b"><i style="width:100%"></i></div></div><div class="link cable"><span>Cable</span></div><div class="node">AP 3<div class="b"><i style="width:100%"></i></div></div></div></div>
+<div class="foot">Illustrative. Real loss per hop varies by product, distance and walls.</div>
+<div class="brand">IntelliConnect <span>Systems</span></div>
+</body></html>
