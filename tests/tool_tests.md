@@ -29,3 +29,9 @@ Rollout 1 passes only when every tool below passes or has a written fallback.
 - list_mails (includeSent true) returned the reply in the Inbox (folder 2993986000000008014) and two copies in Sent, all on the original threadId.
 - Reply text read: "Okay to proceed." Read as approval with no changes.
 - Rules for the agent: find replies by the subject tag and threadId; use the Inbox copy and ignore Sent copies; read plain language ("okay to proceed", "yes", "approved") as approval; treat any other lines as change requests; confirm back what was applied; if nothing arrives, remind once and never assume approval.
+
+## Dedicated sender and folder (6 Dec 2026): Pass
+
+- Sender marketing.system@intelliconnect.ae (alias on tariq.gooro@ mailbox) works through ZohoMail_send_mail with display name "ICS Marketing System" and Reply To marketing.system@.
+- Zoho filter (sender contains marketing.system@ or subject contains [ICS Marketing]) moves mail to the ICS Marketing folder, folderId 2993986000000535003. First test stayed in the Inbox until Tariq fixed the rule; second test (APR-TEST-03) landed in the folder directly.
+- Agent rule: list_mails with folderId 2993986000000535003 to find replies; ignore the Sent copies (folder 2993986000000008022).

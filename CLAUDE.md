@@ -36,4 +36,4 @@ The IntelliConnect Systems marketing system: design, rules, decisions, knowledge
 - Publishing: Zoho Social.
 - Research: Firecrawl.
 - Calendar: Zoho Calendar, dedicated Marketing calendar.
-- Approvals: email from tariq.gooro@intelliconnect.ae (Rollout 1). Telegram in Rollout 2.
+- Approvals: email from marketing.system@intelliconnect.ae (alias on Tariq's mailbox, Reply To the same address) to tariq.gooro@intelliconnect.ae, subject tag "[ICS Marketing]". A Zoho filter moves these to the ICS Marketing folder (folderId 2993986000000535003); read replies from that folder only. Telegram in Rollout 2.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (sender address)
+
+- Approval emails now send from marketing.system@intelliconnect.ae and land in the ICS Marketing folder through a Zoho filter (tested, APR-TEST-03). CLAUDE.md approvals line updated.
+
 ## 2026-12-06 (email approval test)
 
 - Email approval loop tested and passed: Claude sends from Zoho Mail and reads Tariq's reply by subject tag and thread. Rules recorded in tests/tool_tests.md.
