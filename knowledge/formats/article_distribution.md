@@ -22,12 +22,12 @@ An article moves to Scheduled in WordPress (status `future`) after Tariq's yes.
 |---|---|---|---|
 | Company | LinkedIn page | Link post | Company copy |
 | Company | Facebook page | Link post | Company copy |
-| Company | X | Link post | Short copy, 280 characters max |
-| Company | Google Business | Update with Learn more button to the article | GBP copy, no link in text |
+| Company | X | Not scheduled through the connector (see Connector limits) | Short copy, 280 characters max, for Tariq to post by hand |
+| Company | Google Business | Update with the featured image | GBP copy ending with intelliconnect.ae |
 | Company | Instagram | Carousel of the article graphics | IG copy, "Full article on our website", consultation CTA, 5 hashtags |
 | Personal | LinkedIn profile | Link post | Founder copy, 150 to 250 words, ends with a question |
 | Personal | Facebook page | Link post | Founder copy |
-| Personal | X | Link post | Short founder copy |
+| Personal | X | Not scheduled through the connector | Short founder copy, for Tariq to post by hand |
 
 Skip TikTok and YouTube (no links).
 
@@ -74,3 +74,11 @@ Dist ID format: `DS-YYMM-NN`. Status values: Draft, Awaiting approval, Approved,
 | Personal | X | 1510304000000784083 |
 | Personal | LinkedIn profile | 1510304000000784185 |
 | Personal | Instagram | 1510304000000784189 |
+
+## Connector limits (tested 6 Dec 2026)
+
+1. X: Zoho Social's connector warns that X posts sent through it can be flagged as bot activity and the account suspended. Never schedule X through the connector. Write the copy, set the row to Cancelled with a note, and Tariq posts by hand if he wants.
+2. Google Business: `call_to_action` fails validation (EXTRA_KEY_FOUND_IN_JSON). Post with the featured image and end the text with intelliconnect.ae. The button can be added by hand in Zoho Social.
+3. Link posts: pass `link_preview` with url, title, description and the featured image as thumbnail_url, because the article is not public until its publish time.
+4. Media: upload each image with uploadSocialMediaFromUrl from its WordPress URL, then reference it as /ViewProfilePicture.do?fileId=<file_path>.
+5. Validate every post body with validateSocialPost before createSocialSchedule. One Zoho post can cover LinkedIn and Facebook together when the copy is the same; record the same Zoho ID on both rows.

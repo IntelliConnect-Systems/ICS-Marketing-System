@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (reshares scheduled)
+
+- Tariq approved the December reshares. 12 rows scheduled in Zoho Social (8 Zoho posts), 4 X rows cancelled after the connector's bot warning. Distribution tab updated with statuses and Zoho IDs. Connector limits added to the distribution spec.
+
 ## 2026-12-06 (distribution)
 
 - Added the Distribution tab to the Master sheet and the article distribution spec (D38). December reshares DS-2612-01 to 16 written and awaiting Tariq's approval. D39 records the image approach.
