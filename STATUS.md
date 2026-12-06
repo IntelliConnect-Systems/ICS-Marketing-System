@@ -52,3 +52,8 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 ## Open questions for Tariq
 
 - Editor availability over 22 to 31 Dec.
+
+
+## Automation readiness (D38)
+
+Standing principle from Tariq (6 Dec): every process is built so it can run automatically later. For each process, keep four things: a written spec in the repo, inputs read from systems, data in the Master sheet with a status per row, and a single approval point. Built so far: article distribution (Distribution tab, spec in knowledge/formats/article_distribution.md). To do: write the same specs for reel production, LinkedIn posts and the Phase 1 to 4 cycle before R14.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (distribution)
+
+- Added the Distribution tab to the Master sheet and the article distribution spec (D38). December reshares DS-2612-01 to 16 written and awaiting Tariq's approval. D39 records the image approach.
+
 ## 2026-12-06 (scheduled)
 
 - Tariq approved: A1 (post 278) scheduled for Tue 8 Dec 10:00 and A2 (post 279) for Fri 18 Dec 10:00, Dubai time. Both added to the Marketing calendar.
