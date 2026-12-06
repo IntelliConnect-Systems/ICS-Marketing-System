@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (n8n listener)
+
+- Added the Approvals tab to the Master and the n8n workflow agent/n8n/ics_marketing_bot_listener.json for instant bot replies. Waiting for Tariq to import, add credentials and activate.
+
 ## 2026-12-06 (Telegram bot)
 
 - Telegram approval bot set up and tested through Composio (@ics_marketing_system_bot, locked to Tariq's chat). Buttons and replies read on each run; rules in tests/tool_tests.md.

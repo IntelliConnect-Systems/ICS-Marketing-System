@@ -1,0 +1,345 @@
+{
+  "name": "ICS Marketing bot listener",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message",
+          "callback_query"
+        ],
+        "additionalFields": {}
+      },
+      "id": "5abcf35f-1b5d-4e2e-b1d4-e583944e71e1",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "9bda5ea7-75df-4283-b57a-ed71d48d6a19",
+      "credentials": {
+        "telegramApi": {
+          "id": "",
+          "name": "ICS Marketing Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// ICS Marketing bot listener: decide what to do with one Telegram update.\nconst TARIQ = 5850682834;            // only Tariq's chat is acted on\nconst u = $input.first().json;\nconst sd = $getWorkflowStaticData('global');\nconst now = new Date().toLocaleString('en-GB', { timeZone: 'Asia/Dubai' });\nlet out;\n\nif (u.callback_query) {\n  const cq = u.callback_query;\n  if (!cq.from || cq.from.id !== TARIQ) return [];\n  const parts = String(cq.data || '').split('|');\n  const id = parts[0] || '';\n  const action = parts[1] || '';\n  const msg = cq.message || {};\n  const original = String(msg.text || '').split('\\n\\nTap ')[0];\n  const approve = action === 'approve';\n  if (approve) { if (sd.pendingChange === id) sd.pendingChange = ''; }\n  else { sd.pendingChange = id; }\n  out = {\n    isCallback: true,\n    isApprove: approve,\n    callbackId: cq.id,\n    chatId: msg.chat ? msg.chat.id : TARIQ,\n    messageId: msg.message_id,\n    toast: approve ? 'Approved' : 'Type your change as your next message',\n    editText: original + '\\n\\nResult: Approved ' + now,\n    replyText: 'Type your change for ' + id + ' as your next message.',\n    row: { 'Time': now, 'Approval ID': id, 'Action': approve ? 'Approved' : 'Change requested',\n           'Text': '', 'Telegram message ID': msg.message_id, 'Source': 'Telegram', 'Processed': 'No' }\n  };\n} else if (u.message) {\n  const m = u.message;\n  if (!m.from || m.from.id !== TARIQ) return [];\n  const text = String(m.text || '');\n  const id = sd.pendingChange || '';\n  sd.pendingChange = '';\n  let reply;\n  if (text === '/start' || text === 'Start') reply = 'Connected. Approval requests from the ICS Marketing System will arrive here.';\n  else if (id) reply = 'Change saved for ' + id + ': ' + text + '\\nThe agent applies it on its next run.';\n  else reply = 'Got it, saved for the next run.';\n  out = {\n    isCallback: false,\n    isApprove: false,\n    chatId: m.chat.id,\n    messageId: m.message_id,\n    replyText: reply,\n    row: { 'Time': now, 'Approval ID': id, 'Action': id ? 'Change' : 'Note',\n           'Text': text, 'Telegram message ID': m.message_id, 'Source': 'Telegram', 'Processed': 'No' }\n  };\n} else {\n  return [];\n}\nreturn [{ json: out }];\n"
+      },
+      "id": "9b256e04-d246-4e29-b6ce-186703ac05be",
+      "name": "Decide",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify($json.row) }}",
+        "options": {}
+      },
+      "id": "1f56e962-75cc-4b40-abf6-e831ab83a8bd",
+      "name": "Row",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        520
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1xXSO_EudSpsiAyzujKLI-lgRM99PxJSKHBBakY9EDZg",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Approvals",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "7798e9cd-7e2c-41c8-8aff-e963486580a9",
+      "name": "Log to Approvals tab",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        660,
+        520
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "",
+          "name": "Google Sheets"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "668e592d-4060-498f-a2f6-9f28a4c5684c",
+              "leftValue": "={{ $('Decide').item.json.isCallback }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "5f1abb32-bdf2-434e-aa80-1041f96ec909",
+      "name": "Is button tap?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        440,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "callback",
+        "queryId": "={{ $('Decide').item.json.callbackId }}",
+        "additionalFields": {
+          "text": "={{ $('Decide').item.json.toast }}"
+        }
+      },
+      "id": "d79ce5be-4739-4c3d-b36d-53eacf566cf3",
+      "name": "Answer tap",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        660,
+        100
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "",
+          "name": "ICS Marketing Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "b0e96262-62a9-48dd-b0cc-73251be598b0",
+              "leftValue": "={{ $('Decide').item.json.isApprove }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "7204d961-0c8b-4660-b780-8d65335ddc5c",
+      "name": "Is Approve?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        880,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "editMessageText",
+        "chatId": "={{ $('Decide').item.json.chatId }}",
+        "messageId": "={{ $('Decide').item.json.messageId }}",
+        "text": "={{ $('Decide').item.json.editText }}",
+        "additionalFields": {}
+      },
+      "id": "d43da8f2-3560-432c-b323-f22cfede1801",
+      "name": "Mark approved",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1100,
+        0
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "",
+          "name": "ICS Marketing Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Decide').item.json.chatId }}",
+        "text": "={{ $('Decide').item.json.replyText }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "id": "866f764e-cb83-4e3d-9384-e41841028811",
+      "name": "Ask for change",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1100,
+        200
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "",
+          "name": "ICS Marketing Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Decide').item.json.chatId }}",
+        "text": "={{ $('Decide').item.json.replyText }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "id": "3fd7ba91-67d7-436f-bbca-ead6342de1ab",
+      "name": "Confirm message",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        660,
+        320
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "",
+          "name": "ICS Marketing Bot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Decide",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decide": {
+      "main": [
+        [
+          {
+            "node": "Is button tap?",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Row": {
+      "main": [
+        [
+          {
+            "node": "Log to Approvals tab",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is button tap?": {
+      "main": [
+        [
+          {
+            "node": "Answer tap",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Confirm message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Answer tap": {
+      "main": [
+        [
+          {
+            "node": "Is Approve?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Approve?": {
+      "main": [
+        [
+          {
+            "node": "Mark approved",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Ask for change",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Dubai"
+  },
+  "pinData": {}
+}
