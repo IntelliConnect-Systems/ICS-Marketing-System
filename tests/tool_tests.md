@@ -36,7 +36,10 @@ Rollout 1 passes only when every tool below passes or has a written fallback.
 - Zoho filter (sender contains marketing.system@ or subject contains [ICS Marketing]) moves mail to the ICS Marketing folder, folderId 2993986000000535003. First test stayed in the Inbox until Tariq fixed the rule; second test (APR-TEST-03) landed in the folder directly.
 - Agent rule: list_mails with folderId 2993986000000535003 to find replies; ignore the Sent copies (folder 2993986000000008022).
 
-## Telegram approval loop (6 Dec 2026): Pass
+## Telegram approval loop (6 Dec 2026): Pass, then parked (D41)
+
+Superseded the same evening: Telegram is notifications only until Rollout 2. The n8n listener now receives all updates through a webhook, so TELEGRAM_GET_UPDATES polling no longer works and the rules below are kept for reference only. Instant reply test APR-TEST-05 through n8n passed (tap, change prompt, typed change logged in the n8n data table) before the switch.
+
 
 - Bot @ics_marketing_system_bot (id 9034657884), connected in Composio as account telegram_exempt-dorm. The token lives in Composio only.
 - Locked to Tariq: chat ID 5850682834 (@tgooro). Act only on updates whose from.id is 5850682834; ignore all others.

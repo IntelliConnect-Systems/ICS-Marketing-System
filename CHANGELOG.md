@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (D41 Telegram notifications only)
+
+- Decision D41: Telegram for notifications only, email the official approval channel until Rollout 2. n8n listener switched to point every reply to email. CLAUDE.md, tool tests and n8n README updated.
+
 ## 2026-12-06 (n8n listener live build)
 
 - Built "ICS Marketing bot listener" (IVmuy5W8N6jz5jRy) directly in n8n through the MCP, logging to the n8n data table ics_marketing_approvals. Tariq added the Telegram credential; workflow published the same evening. Test approval APR-TEST-05 sent; Composio getUpdates polling no longer applies.

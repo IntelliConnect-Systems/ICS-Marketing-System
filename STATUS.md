@@ -56,6 +56,8 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Automation readiness (D38)
 
+Approvals (D41, 6 Dec): email from marketing.system@ is the only official approval channel until Rollout 2. Telegram sends notifications only; the n8n listener points any reply back to email.
+
 Standing principle from Tariq (6 Dec): every process is built so it can run automatically later. For each process, keep four things: a written spec in the repo, inputs read from systems, data in the Master sheet with a status per row, and a single approval point. Built so far: article distribution (Distribution tab, spec in knowledge/formats/article_distribution.md). To do: write the same specs for reel production, LinkedIn posts and the Phase 1 to 4 cycle before R14.
 
 
