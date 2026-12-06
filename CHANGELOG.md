@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (decisions D40)
+
+- Recorded D40. Removed the two December Instagram carousels from Zoho Social (Tariq posts them); Distribution rows DS-2612-05 and 13 set to Manual (Tariq posts). Zoho Mail read access confirmed with list_mails; reply reading test proposed.
+
 ## 2026-12-06 (process map)
 
 - Wrote the full process map with owners today and in the target state, automation readiness per step, recommended automation order, gaps and open decisions, as a Claude doc for Tariq's review.

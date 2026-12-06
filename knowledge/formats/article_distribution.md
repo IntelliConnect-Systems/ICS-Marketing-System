@@ -24,7 +24,7 @@ An article moves to Scheduled in WordPress (status `future`) after Tariq's yes.
 | Company | Facebook page | Link post | Company copy |
 | Company | X | Not scheduled through the connector (see Connector limits) | Short copy, 280 characters max, for Tariq to post by hand |
 | Company | Google Business | Update with the featured image | GBP copy ending with intelliconnect.ae |
-| Company | Instagram | Carousel of the article graphics | IG copy, "Full article on our website", consultation CTA, 5 hashtags |
+| Company | Instagram | Carousel of the article graphics. Status Manual (Tariq posts): never scheduled through Zoho (D40) | IG copy, "Full article on our website", consultation CTA, 5 hashtags |
 | Personal | LinkedIn profile | Link post | Founder copy, 150 to 250 words, ends with a question |
 | Personal | Facebook page | Link post | Founder copy |
 | Personal | X | Not scheduled through the connector | Short founder copy, for Tariq to post by hand |
@@ -52,7 +52,7 @@ One row per channel in the Master sheet **Distribution** tab:
 
 `Dist ID | Source piece | Source URL | Brand | Channel | Format | Publish (Dubai) | Copy | Media | Status | Approved by | Zoho Social ID | Notes`
 
-Dist ID format: `DS-YYMM-NN`. Status values: Draft, Awaiting approval, Approved, Scheduled, Published, Failed, Cancelled.
+Dist ID format: `DS-YYMM-NN`. Status values: Draft, Awaiting approval, Approved, Manual (Tariq posts), Scheduled, Published, Failed, Cancelled.
 
 ## Approval and scheduling
 
