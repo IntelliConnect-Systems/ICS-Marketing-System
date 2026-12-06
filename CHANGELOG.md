@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (Telegram bot)
+
+- Telegram approval bot set up and tested through Composio (@ics_marketing_system_bot, locked to Tariq's chat). Buttons and replies read on each run; rules in tests/tool_tests.md.
+
 ## 2026-12-06 (sender address)
 
 - Approval emails now send from marketing.system@intelliconnect.ae and land in the ICS Marketing folder through a Zoho filter (tested, APR-TEST-03). CLAUDE.md approvals line updated.

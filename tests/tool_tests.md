@@ -35,3 +35,16 @@ Rollout 1 passes only when every tool below passes or has a written fallback.
 - Sender marketing.system@intelliconnect.ae (alias on tariq.gooro@ mailbox) works through ZohoMail_send_mail with display name "ICS Marketing System" and Reply To marketing.system@.
 - Zoho filter (sender contains marketing.system@ or subject contains [ICS Marketing]) moves mail to the ICS Marketing folder, folderId 2993986000000535003. First test stayed in the Inbox until Tariq fixed the rule; second test (APR-TEST-03) landed in the folder directly.
 - Agent rule: list_mails with folderId 2993986000000535003 to find replies; ignore the Sent copies (folder 2993986000000008022).
+
+## Telegram approval loop (6 Dec 2026): Pass
+
+- Bot @ics_marketing_system_bot (id 9034657884), connected in Composio as account telegram_exempt-dorm. The token lives in Composio only.
+- Locked to Tariq: chat ID 5850682834 (@tgooro). Act only on updates whose from.id is 5850682834; ignore all others.
+- Sent APR-TEST-04 with inline buttons (callback_data "<ID>|approve" and "<ID>|change"). Tariq tapped Approve, Change, Approve. TELEGRAM_GET_UPDATES returned all three as callback_query updates, in order.
+- No server runs between agent runs, so a tap shows a loading spinner and nothing happens until the next run reads it. Tell Tariq this; instant feedback needs the always on service (n8n on the VPS, later).
+- Rules for the agent:
+  1. Read with TELEGRAM_GET_UPDATES using the stored offset (last update_id + 1). Store the new offset after each run. Next offset after this test: 408009839. Only one poller at a time.
+  2. Latest action per ID wins. A Change tap means wait for a typed message from Tariq after that tap; apply it as the change.
+  3. After reading, edit the original message to show the result and remove the buttons (TELEGRAM_EDIT_MESSAGE with an empty inline_keyboard), then send a short confirmation.
+  4. Updates are kept by Telegram for 24 hours only. The agent must run at least once a day while an approval is open, or fall back to email.
+  5. Email (marketing.system@) stays the fallback and the record for month plan approvals.
