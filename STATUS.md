@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05 (06:20)
+Last updated: 2026-12-06 (21:45)
 
 ## Where we are
 
@@ -22,7 +22,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 | 4 | Review (1 Sep to 30 Nov) in the Review tab: per post results, hooks, formats, buyer profiles, leads by source | Claude | Sun 6 Dec | Done (company YouTube titles still pending on API quota) |
 | 5 | Market and trend research in the Research tab | Claude | Sun 6 Dec | Done, first pass (13 findings) |
 | 6 | Gate 1: Tariq locks the view of Sep to Nov and the January themes | Tariq | Mon 7 Dec | Done: "ok" on 5 Dec, all as recommended (D18 to D26) |
-| 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | In progress: Drive and Mail pass; Calendar pass (Tariq confirmed); WordPress pass via AI Engine MCP connector; Zoho Social moved to step 12 |
+| 7 | Remaining tool tests: Drive folder generation, Zoho Calendar, Zoho Social scheduling, WordPress draft, Zoho Mail approval | Claude, Tariq checks | Thu 10 Dec | Done: Drive, Mail (dedicated sender and folder), Calendar, WordPress and Zoho Social scheduling all pass (6 Dec reshares scheduled). Telegram set to notifications only (D41) |
 | 8 | Marketing calendar in Zoho Calendar with the January cycle deadlines | Claude | Thu 10 Dec | Done: cycle dates and every January piece added (caluid 7c83937387b5426096afe57bbe937fc1) |
 | 9 | Knowledge files, first versions: context, rules, Hook Bank, 5 format templates | Claude | Sun 13 Dec | In progress: rules and Hook Bank seeded |
 | 10 | Recommendations and the January Month Structure; Gate 2 | Claude, then Tariq | Mon 14 Dec | Done: Gate 2 locked 5 Dec, 35 pieces (months/2027_01/gate_2.md) |
@@ -33,7 +33,7 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Side work
 
-- December 2026 side batch (D36): 8 reels and 2 articles outside the cycle. See side_batches/2026_12/README.md. Scripts v2 done; teleprompter files, editor briefs and posting sets in Founder Content / Dec 2026; editor tracker updated. Next: recording Mon 7 or Tue 8, then raws to the editor after Tariq's yes; article images.
+- December 2026 side batch (D36): 8 reels and 2 articles outside the cycle. See side_batches/2026_12/README.md. Reels: one folder per reel in 2 Raw & Briefs with its brief; recording Mon 7 or Tue 8, then raws to the editor after Tariq's yes. Articles: A1 scheduled 8 Dec and A2 18 Dec with images; reshares scheduled in Zoho Social; Tariq posts the Instagram carousels 9 and 19 Dec at 19:00.
 - Lesson: Phase 1 review must read the TG Editor Tracker for recorded but unposted pieces, not only posted results (found 5 Dec: TG-025 to TG-036 still in revisions or with the editor).
 - January Phase 3 review batches now in Zoho Projects: batch 2 LinkedIn by 23 Dec, batch 3 blogs and Google Business by 28 Dec.
 
@@ -46,8 +46,11 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 
 ## Next actions
 
-2. Build the January Month Structure in the Plan tab (step 10) and the first knowledge files (step 9).
-3. Step 7 left: Zoho Social scheduling, tested at step 12.
+1. Tariq: record D01 to D08 (Mon 7 or Tue 8 Dec).
+2. Tariq: Gate 3 review of FV01 to FV08 scripts by Wed 16 Dec.
+3. Claude: finish knowledge files (step 9) by Sun 13 Dec, including the process specs for reels, LinkedIn and the monthly cycle (D38).
+4. Claude: January Phase 3 drafts, LinkedIn batch by 23 Dec, blogs and Google Business by 28 Dec.
+5. Claude: scheduling agent groundwork for January posting (D40, automation step 1).
 
 ## Open questions for Tariq
 
