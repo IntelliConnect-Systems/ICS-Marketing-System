@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (A2 images)
+
+- A2 (draft 279): GPT Image 2.6 featured image via HeyGen (media 295), 3 dark style graphics (media 296, 297, 298), Sources section with UAE Consumer Protection Law, u.ae consumer protection page and ETSI EN 303 645. Both December articles now wait for Tariq's review and publish.
+
 ## 2026-12-06
 
 - A1 (draft 278): featured image replaced with GPT Image 2.6 via HeyGen (media 288). Graphics redone in a dark brand style with circuit texture, graphic 1 as an illustrated villa cross section (media 289, 290, 291). Wordmark now reads IntelliConnect Systems. Templates base2.css and g1v2 to g3v2 are the standard for article graphics.
