@@ -21,3 +21,11 @@ Rollout 1 passes only when every tool below passes or has a written fallback.
 | Zoho Social | Schedule one founder and one company post | | Deferred to step 12 | Test with the first real January posts after Gate 4, instead of dummy posts; Company brand channels all token_active on 2026-12-05 (Facebook, X, LinkedIn page, Instagram, Google Business, YouTube, TikTok, WhatsApp) |
 | WordPress | Save a blog draft | 2026-12-05 | Pass | AI Engine plugin (Meow Apps) MCP server on live intelliconnect.ae, claude.ai custom connector "Intelliconnect_MCP" via OAuth as Editor user claude.marketing. Tested: create draft (post 276), edit content, set category, add comment and threaded reply, undo via mcp_undo_change. Note: MCP comments post with a blank author name |
 | Zoho Mail | Gate email and reply | 2026-12-05 | Send: Pass; reply: pending | Gate 1 email sent from tariq.gooro@intelliconnect.ae |
+
+## Zoho Mail approval loop (6 Dec 2026): Pass
+
+- Sent "[ICS Marketing] Approval: TEST month plan #APR-TEST-01" from tariq.gooro@intelliconnect.ae to itself with ZohoMail_send_mail.
+- Tariq replied from his mail app. The reply was stuck in his outbox for about 10 minutes, then arrived.
+- list_mails (includeSent true) returned the reply in the Inbox (folder 2993986000000008014) and two copies in Sent, all on the original threadId.
+- Reply text read: "Okay to proceed." Read as approval with no changes.
+- Rules for the agent: find replies by the subject tag and threadId; use the Inbox copy and ignore Sent copies; read plain language ("okay to proceed", "yes", "approved") as approval; treat any other lines as change requests; confirm back what was applied; if nothing arrives, remind once and never assume approval.

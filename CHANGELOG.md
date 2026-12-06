@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (email approval test)
+
+- Email approval loop tested and passed: Claude sends from Zoho Mail and reads Tariq's reply by subject tag and thread. Rules recorded in tests/tool_tests.md.
+
 ## 2026-12-06 (decisions D40)
 
 - Recorded D40. Removed the two December Instagram carousels from Zoho Social (Tariq posts them); Distribution rows DS-2612-05 and 13 set to Manual (Tariq posts). Zoho Mail read access confirmed with list_mails; reply reading test proposed.
