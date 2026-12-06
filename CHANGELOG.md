@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (scheduled)
+
+- Tariq approved: A1 (post 278) scheduled for Tue 8 Dec 10:00 and A2 (post 279) for Fri 18 Dec 10:00, Dubai time. Both added to the Marketing calendar.
+
 ## 2026-12-06 (A2 images)
 
 - A2 (draft 279): GPT Image 2.6 featured image via HeyGen (media 295), 3 dark style graphics (media 296, 297, 298), Sources section with UAE Consumer Protection Law, u.ae consumer protection page and ETSI EN 303 645. Both December articles now wait for Tariq's review and publish.
