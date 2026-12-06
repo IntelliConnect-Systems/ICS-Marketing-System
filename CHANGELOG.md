@@ -2,7 +2,7 @@
 
 ## 2026-12-06 (n8n listener live build)
 
-- Built "ICS Marketing bot listener" (IVmuy5W8N6jz5jRy) directly in n8n through the MCP, logging to the n8n data table ics_marketing_approvals. Waiting for Tariq to add the Telegram credential, then publish and test.
+- Built "ICS Marketing bot listener" (IVmuy5W8N6jz5jRy) directly in n8n through the MCP, logging to the n8n data table ics_marketing_approvals. Tariq added the Telegram credential; workflow published the same evening. Test approval APR-TEST-05 sent; Composio getUpdates polling no longer applies.
 
 ## 2026-12-06 (n8n listener)
 

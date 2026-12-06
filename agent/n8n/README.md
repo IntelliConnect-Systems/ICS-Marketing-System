@@ -9,7 +9,7 @@ Flow: Telegram Trigger (message, callback_query; user ID 5850682834 only), then 
 Log: n8n Data Table `ics_marketing_approvals` (id gig3ET8B7uol0YTk). Columns: time, approval_id, action, text, telegram_message_id, source, processed. Chosen over the Master Approvals tab so no Google credential is needed in n8n. The Approvals tab stays as the mirror the agent writes after it processes rows.
 
 Setup:
-1. Credential "ICS Marketing Bot" (Telegram API, bot token from @BotFather) on the trigger and the four Telegram nodes. Tariq enters the token in the n8n UI; it never goes in chat or this repo.
-2. Publish. Publishing registers the Telegram webhook; from then on TELEGRAM_GET_UPDATES through Composio stops working. Sending through Composio still works.
+1. Credential "Telegram account" (id sSA7RN6FdNME3yg8, Telegram API, bot token entered by Tariq in the n8n UI) on the trigger and the four Telegram nodes. The token never goes in chat or this repo.
+2. Published 6 Dec 2026. Publishing registers the Telegram webhook; from then on TELEGRAM_GET_UPDATES through Composio stops working. Sending through Composio still works.
 
 Agent rule: read data table rows where processed is No (n8n MCP get_data_table_rows), apply them, then set processed to Yes and mirror the row to the Master Approvals tab.
