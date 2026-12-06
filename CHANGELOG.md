@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 (process map)
+
+- Wrote the full process map with owners today and in the target state, automation readiness per step, recommended automation order, gaps and open decisions, as a Claude doc for Tariq's review.
+
 ## 2026-12-06 (reshares scheduled)
 
 - Tariq approved the December reshares. 12 rows scheduled in Zoho Social (8 Zoho posts), 4 X rows cancelled after the connector's bot warning. Distribution tab updated with statuses and Zoho IDs. Connector limits added to the distribution spec.

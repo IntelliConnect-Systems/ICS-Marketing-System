@@ -57,3 +57,6 @@ Status values: Not started, In progress, Waiting on Tariq, Done.
 ## Automation readiness (D38)
 
 Standing principle from Tariq (6 Dec): every process is built so it can run automatically later. For each process, keep four things: a written spec in the repo, inputs read from systems, data in the Master sheet with a status per row, and a single approval point. Built so far: article distribution (Distribution tab, spec in knowledge/formats/article_distribution.md). To do: write the same specs for reel production, LinkedIn posts and the Phase 1 to 4 cycle before R14.
+
+
+Process map and automation plan for Tariq's review (6 Dec): Claude doc https://claude.ai/artifact/MjP6NEktW6MKNqqAp5YE7n. Once he decides on the open points, copy the agreed version into runbook/ as the source of truth.
