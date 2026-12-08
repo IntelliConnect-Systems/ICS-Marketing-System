@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 (Instagram carousels)
+
+- Gap fixed: the article carousels had no slides, only 16:9 article graphics. Built 4:5 carousels for A1 (6 slides) and A2 (5 slides) from side_batches/2026_12/carousels/build.py, uploaded with caption files to Drive 05 Side Batches, linked in Distribution rows DS-2612-05 and DS-2612-13. Spec updated so every article gets a built 4:5 carousel.
+
 ## 2026-12-08 (article cadence confirmed)
 
 - A1 published 10:00 by WordPress schedule, company reshares 11:00 by Zoho Social. Tariq confirmed the cadence; article_distribution.md timing rules marked confirmed.

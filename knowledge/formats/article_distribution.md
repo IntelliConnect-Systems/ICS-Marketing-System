@@ -24,7 +24,7 @@ An article moves to Scheduled in WordPress (status `future`) after Tariq's yes.
 | Company | Facebook page | Link post | Company copy |
 | Company | X | Not scheduled through the connector (see Connector limits) | Short copy, 280 characters max, for Tariq to post by hand |
 | Company | Google Business | Update with the featured image | GBP copy ending with intelliconnect.ae |
-| Company | Instagram | Carousel of the article graphics. Status Manual (Tariq posts): never scheduled through Zoho (D40) | IG copy, "Full article on our website", consultation CTA, 5 hashtags |
+| Company | Instagram | Carousel built for Instagram at 1080 by 1350 (4:5), never the 16:9 article graphics: cover slide (featured photo plus hook), one slide per article graphic redrawn for portrait, closing slide with the consultation CTA. Slides and a caption file go to Drive, IntelliConnect Marketing System / 05 Side Batches (or the month folder) / <article>_carousel, and the Media cell links that folder. Status Manual (Tariq posts): never scheduled through Zoho (D40) | IG copy, "Full article on our website", consultation CTA, 5 hashtags |
 | Personal | LinkedIn profile | Link post | Founder copy, 150 to 250 words, ends with a question |
 | Personal | Facebook page | Link post | Founder copy |
 | Personal | X | Not scheduled through the connector | Short founder copy, for Tariq to post by hand |
