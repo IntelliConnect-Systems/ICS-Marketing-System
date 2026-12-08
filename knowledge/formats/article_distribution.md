@@ -33,6 +33,9 @@ Skip TikTok and YouTube (no links).
 
 ## Timing rules
 
+Confirmed by Tariq on 8 Dec 2026 after the A1 run: article first, company an hour later, personal the next working day.
+
+0. Article: WordPress publishes it at the scheduled time (default 10:00 Dubai) once Tariq approves.
 1. Company link posts: publish day, one hour after the article goes live.
 2. Company Instagram carousel: the next day at 19:00. If that day has a reel, move to the next free day.
 3. Personal posts: the next working day (Monday to Friday) at 09:00, never the same day as the company posts.

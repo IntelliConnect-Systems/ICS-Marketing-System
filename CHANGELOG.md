@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 (article cadence confirmed)
+
+- A1 published 10:00 by WordPress schedule, company reshares 11:00 by Zoho Social. Tariq confirmed the cadence; article_distribution.md timing rules marked confirmed.
+
 ## 2026-12-06 (D41 Telegram notifications only)
 
 - Decision D41: Telegram for notifications only, email the official approval channel until Rollout 2. n8n listener switched to point every reply to email. CLAUDE.md, tool tests and n8n README updated.
