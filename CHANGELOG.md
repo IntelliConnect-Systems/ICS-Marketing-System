@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 (posting tasks, D42)
+
+- Created Zoho Projects "ICS Content Posting" with task list December 2026: A1 and A2 carousels and reels D01 to D08, each dated, timed and linked. CLAUDE.md, the distribution spec and decisions updated.
+
 ## 2026-12-08 (Instagram carousels)
 
 - Gap fixed: the article carousels had no slides, only 16:9 article graphics. Built 4:5 carousels for A1 (6 slides) and A2 (5 slides) from side_batches/2026_12/carousels/build.py, uploaded with caption files to Drive 05 Side Batches, linked in Distribution rows DS-2612-05 and DS-2612-13. Spec updated so every article gets a built 4:5 carousel.

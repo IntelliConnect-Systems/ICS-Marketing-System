@@ -41,6 +41,8 @@ Confirmed by Tariq on 8 Dec 2026 after the A1 run: article first, company an hou
 3. Personal posts: the next working day (Monday to Friday) at 09:00, never the same day as the company posts.
 4. Never on the same day and channel as a founder reel or a planned post.
 
+5. Every row with Status Manual (Tariq posts) also gets a task in Zoho Projects "ICS Content Posting" under that month's task list, dated and timed to the publish slot, with the Drive link and row ID in the description.
+
 ## Copy rules
 
 1. All rules in `knowledge/rules.md` apply.
